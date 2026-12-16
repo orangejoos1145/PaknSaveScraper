@@ -1,6 +1,6 @@
 Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Link
 5028110-EA-000,,Avocado,ea,1.39,Yes,5 for $5.00,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5028110_ea_000pns?name=avocado
-5105213-KGM-000,,NZ Chicken Drumsticks,kg,4.89,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5105213_kgm_000pns?name=nz-chicken-drumsticks
+5105213-KGM-000,,NZ Chicken Drumsticks,kg,3.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5105213_kgm_000pns?name=nz-chicken-drumsticks
 5022379-EA-000,Paseo,Paseo Pure Luxury 3 Ply Long Toilet Tissue,8 x 270 sheets,5.49,Yes,,Household & Cleaning,"Toilet Paper, Tissues & Paper Towels",https://www.paknsave.co.nz/shop/product/5022379_ea_000pns?name=pure-luxury-3-ply-long-toilet-tissue
 5010717-EA-000,Bluebird,Bluebird Originals Ready Salted Potato Chips,150g,2.49,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5010717_ea_000pns?name=originals-ready-salted-potato-chips
 5010716-EA-000,Bluebird,Bluebird Originals Chicken Potato Chips,150g,2.49,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5010716_ea_000pns?name=originals-chicken-potato-chips
@@ -71,7 +71,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5008749-EA-000,Anchor,Anchor Vanilla Flavoured Custard,1kg,4.69,Yes,,"Fridge, Deli & Eggs","Cream, Custard & Desserts",https://www.paknsave.co.nz/shop/product/5008749_ea_000pns?name=vanilla-flavoured-custard
 5009657-EA-000,Whittaker's,Whittaker's Fruit And Nut 33% Cocoa Milk Chocolate Block,250g,7.09,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5009657_ea_000pns?name=fruit-and-nut-33%-cocoa-milk-chocolate-block
 5018433-EA-000,Mountain Dew,Mountain Dew Soft Drink,2l,1.99,Yes,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5018433_ea_000pns?name=soft-drink
-5026819-EA-000,Pams,Pams Whole Chicken Large,1.9kg,15.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5026819_ea_000pns?name=whole-chicken-large
+5026819-EA-000,Pams,Pams Whole Chicken Large,1.9kg,9.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5026819_ea_000pns?name=whole-chicken-large
 5003508-EA-000,Castello,Castello Creamy Blue Cheese,150g,7.49,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5003508_ea_000pns?name=creamy-blue-cheese
 5027952-EA-000,Tip Top,Tip Top French Vanilla Ice Cream,2l,4.79,Yes,Multibuy deal,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5027952_ea_000pns?name=french-vanilla-ice-cream
 5001550-EA-000,Fanta,Fanta Orange Soft Drink,1.5l,2.19,Yes,Multibuy deal,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5001550_ea_000pns?name=orange-soft-drink
@@ -83,7 +83,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5003287-EA-000,Mainland,Mainland Mild & Creamy Edam Cheese,1kg,12.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5003287_ea_000pns?name=mild-&-creamy-edam-cheese
 5008942-EA-000,Proper Crisps,Proper Crisps Marlborough Sea Salt Potato Crisps,150g,2.99,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5008942_ea_000pns?name=marlborough-sea-salt-potato-crisps
 5009663-EA-000,Whittaker's,Whittaker's White 28% Cocoa Chocolate Block,250g,7.09,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5009663_ea_000pns?name=white-28%-cocoa-chocolate-block
-5234865-EA-000,Whittaker's,Whittaker's Dark Salted Caramel 62% Cocoa Dark Chocolate Block,250g,7.09,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5234865_ea_000pns?name=dark-salted-caramel-62%-cocoa-dark-chocolate-block
 5013472-EA-000,Mainland,Mainland Smooth & Creamy Colby Cheese,1kg,12.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5013472_ea_000pns?name=smooth-&-creamy-colby-cheese
 5259965-KGM-000,Leigh Fish,Leigh Fish Premium Whole Snapper,kg,13.88,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5259965_kgm_000pns?name=premium-whole-snapper
 5276031-EA-000,Meadow Mushrooms,Meadow Mushrooms Small Portabello Mushrooms,200g,3.99,Yes,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5276031_ea_000pns?name=small-portabello-mushrooms
@@ -137,6 +136,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5090399-EA-000,Proper Crisps,Proper Crisps Lightly Salted Kumara Crisps,100g,2.99,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5090399_ea_000pns?name=lightly-salted-kumara-crisps
 5037531-EA-000,Graze,Graze Cranberry Nut Medley,515g,14.99,Yes,Multibuy deal,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5037531_ea_000pns?name=cranberry-nut-medley
 5018082-EA-000,Only Organic,Only Organic Mango & Yoghurt Brekkie 8+ Months,120g,1.69,Yes,4 for $5.00,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5018082_ea_000pns?name=mango-&-yoghurt-brekkie-8+-months
+5018092-EA-000,Only Organic,Only Organic Banana Berries & Yoghurt Brekkie 8+ Months,120g,1.69,Yes,4 for $5.00,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5018092_ea_000pns?name=banana-berries-&-yoghurt-brekkie-8+-months
 5026651-EA-000,Tip Top,Tip Top Jelly Tip Ice Cream,2l,4.79,Yes,Multibuy deal,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5026651_ea_000pns?name=jelly-tip-ice-cream
 5035810-EA-000,Dettol,Dettol Profresh Citrus Splash Antibacterial Body Wash,950ml,5.99,Yes,,Health & Body,"Bath, Shower & Soap",https://www.paknsave.co.nz/shop/product/5035810_ea_000pns?name=profresh-citrus-splash-antibacterial-body-wash
 5005845-EA-000,Spring Fresh,Spring Fresh Lemon Scented Extra Large Multi-Purpose Anti-Bacterial Wipes,80pk,2.99,Yes,,Household & Cleaning,Cleaning & Accessories,https://www.paknsave.co.nz/shop/product/5005845_ea_000pns?name=lemon-scented-extra-large-multi-purpose-anti-bacterial-wipes
@@ -276,7 +276,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5011123-EA-000,Kapiti,Kapiti Vanilla Bean Ice Cream,1l,8.49,Yes,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5011123_ea_000pns?name=vanilla-bean-ice-cream
 5201219-EA-000,Sunsilk,Sunsilk Brilliant Shine Conditioner,350ml,3.49,Yes,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5201219_ea_000pns?name=brilliant-shine-conditioner
 5240004-EA-000,Waitoa,Waitoa Gluten Free Premium Chicken Fillet Burgers,400g,8.99,Yes,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5240004_ea_000pns?name=gluten-free-premium-chicken-fillet-burgers
-5011577-EA-000,Lift,Lift Diet Sparkling Lemon Fruit Drink,1.5l,2.19,Yes,Multibuy deal,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5011577_ea_000pns?name=diet-sparkling-lemon-fruit-drink
 5015187-EA-000,Betty Crocker,Betty Crocker Kids Rainbow Cookie Mix,495g,3.99,Yes,,Pantry,Baking Supplies & Sugar,https://www.paknsave.co.nz/shop/product/5015187_ea_000pns?name=kids-rainbow-cookie-mix
 5032740-EA-000,Mrs Rogers,Mrs Rogers Naturals Eco Garlic Salt,80g,1.99,Yes,2 for $3.00,Pantry,"Spices, Seasoning & Coatings",https://www.paknsave.co.nz/shop/product/5032740_ea_000pns?name=naturals-eco-garlic-salt
 5026701-EA-000,Mrs Rogers,Mrs Rogers Naturals Eco Basil,10g,1.99,Yes,2 for $3.00,Pantry,"Spices, Seasoning & Coatings",https://www.paknsave.co.nz/shop/product/5026701_ea_000pns?name=naturals-eco-basil
@@ -295,7 +294,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5204984-EA-000,Pams,Pams Halved Peaches In Juice,410g,1.69,Yes,2 for $3.00,Pantry,Canned Foods & Packets,https://www.paknsave.co.nz/shop/product/5204984_ea_000pns?name=halved-peaches-in-juice
 5014013-EA-000,Hummingbird,Hummingbird Crave Organic Fair Trade Plunger Coffee,200g,7.99,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5014013_ea_000pns?name=crave-organic-fair-trade-plunger-coffee
 5283752-EA-000,Sunsilk,Sunsilk Total Care 2in1 Shampoo,350ml,3.49,Yes,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5283752_ea_000pns?name=total-care-2in1-shampoo
-5094331-EA-000,Huggies,Huggies Ultra Dry Nappies For Boys Size 4 10-15kg,72pk,27.99,Yes,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5094331_ea_000pns?name=ultra-dry-nappies-for-boys-size-4-10-15kg
 5000263-EA-000,Lindauer,Lindauer Rose,750ml,10.99,Yes,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5000263_ea_000pns?name=rose
 5026694-EA-000,Mrs Rogers,Mrs Rogers Naturals Eco Ground Nutmeg,20g,1.99,Yes,2 for $3.00,Pantry,"Spices, Seasoning & Coatings",https://www.paknsave.co.nz/shop/product/5026694_ea_000pns?name=naturals-eco-ground-nutmeg
 5010766-EA-000,Palmolive Naturals,Palmolive Naturals Softening Aloe Vera & Chamomile Liquid Hand Wash Pump,250ml,2.0,Yes,,Health & Body,"Bath, Shower & Soap",https://www.paknsave.co.nz/shop/product/5010766_ea_000pns?name=softening-aloe-vera-&-chamomile-liquid-hand-wash-pump
@@ -307,7 +305,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5026689-EA-000,Mrs Rogers,Mrs Rogers Eco Cumin Seeds,30g,1.99,Yes,2 for $3.00,Pantry,"Spices, Seasoning & Coatings",https://www.paknsave.co.nz/shop/product/5026689_ea_000pns?name=eco-cumin-seeds
 5238051-EA-000,Heineken,Heineken 0.0% Alcohol Free Lager Beer Bottles,12 x 330ml,23.99,Yes,,"Beer, Wine & Cider",Alcohol Free Drinks,https://www.paknsave.co.nz/shop/product/5238051_ea_000pns?name=0.0%-alcohol-free-lager-beer-bottles
 5039395-EA-000,The Ned,The Ned Pinot Rose,750ml,12.99,Yes,,"Beer, Wine & Cider",Rose Wine,https://www.paknsave.co.nz/shop/product/5039395_ea_000pns?name=pinot-rose
-5094332-EA-000,Huggies,Huggies Ultra Dry Nappies For Girls Size 4 10-15kg,72pk,27.99,Yes,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5094332_ea_000pns?name=ultra-dry-nappies-for-girls-size-4-10-15kg
 5265630-EA-000,19 Crimes,19 Crimes Hard Chardonnay,750ml,12.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5265630_ea_000pns?name=hard-chardonnay
 5218272-EA-000,Diet Coca-Cola,Diet Coca-Cola Soft Drink Cans,24 x 330ml,18.99,Yes,Multibuy deal,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5218272_ea_000pns?name=soft-drink-cans
 5029390-EA-000,Southern Ocean,Southern Ocean New Zealand King Salmon Pieces,150g,9.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5029390_ea_000pns?name=new-zealand-king-salmon-pieces
@@ -361,7 +358,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5084603-EA-000,Napro Palette,Napro Palette Intensive Medium Brown 4-0 Hair Colour,1pk,6.49,Yes,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5084603_ea_000pns?name=intensive-medium-brown-4-0-hair-colour
 5266600-EA-000,Lynx,Lynx Anarchy For Her Rose & Bergamot 48hr Deodorant Antiperspirant Bodyspray,165ml,4.49,Yes,,Super Deals Week 1,Super Deals Week 1,https://www.paknsave.co.nz/shop/product/5266600_ea_000pns?name=anarchy-for-her-rose-&-bergamot-48hr-deodorant-antiperspirant-bodyspray
 5000250-EA-000,Moet & Chandon,Moet & Chandon Imperial Brut,750ml,54.99,Yes,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5000250_ea_000pns?name=imperial-brut
-5028528-EA-000,Huggies,Huggies Nappies Newborn For Boys & Girls Size 1 Up To 5kg,108pk,27.99,Yes,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5028528_ea_000pns?name=nappies-newborn-for-boys-&-girls-size-1-up-to-5kg
 5026211-EA-000,Olay,Olay Moisturising Cream,100g,7.49,Yes,,Health & Body,Skin Care & Sun Care,https://www.paknsave.co.nz/shop/product/5026211_ea_000pns?name=moisturising-cream
 5039589-EA-000,Panhead,Panhead Supercharger American Pale Ale Bottles,6 x 330ml,18.99,Yes,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5039589_ea_000pns?name=supercharger-american-pale-ale-bottles
 5226688-EA-000,Magnum,Magnum Classic Ice Cream Tub,440ml,5.99,Yes,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5226688_ea_000pns?name=classic-ice-cream-tub
@@ -525,7 +521,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5309766-EA-000,Rainbow,Rainbow Awesome Value Marshmallows,200g,2.39,Yes,2 for $3.00,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5309766_ea_000pns?name=awesome-value-marshmallows
 5309765-EA-000,Rainbow,Rainbow Awesome Value Jelly Beans,200g,2.39,Yes,2 for $3.00,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5309765_ea_000pns?name=awesome-value-jelly-beans
 5309763-EA-000,Rainbow,Rainbow Awesome Value Baby Fish,160g,2.39,Yes,2 for $3.00,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5309763_ea_000pns?name=awesome-value-baby-fish
-5308262-EA-000,Stoke,Stoke Pilsner Cans,12 x 330ml,19.99,Yes,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5308262_ea_000pns?name=pilsner-cans
 5308260-EA-000,Stoke,Stoke IPA India Pale Ale Cans,12 x 330ml,19.99,Yes,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5308260_ea_000pns?name=ipa-india-pale-ale-cans
 5308259-EA-000,Stoke,Stoke Hazy Juicy Pale Ale Cans,12 x 330ml,19.99,Yes,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5308259_ea_000pns?name=hazy-juicy-pale-ale-cans
 5307724-EA-000,Coca-Cola,Coca-Cola Zero Sugar Caffeine Free Soft Drink,1.5l,2.19,Yes,Multibuy deal,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5307724_ea_000pns?name=zero-sugar-caffeine-free-soft-drink
@@ -575,6 +570,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5040670-EA-000,,Paw Paw,ea,4.49,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040670_ea_000pns?name=paw-paw
 5046141-EA-000,,Blackberries,125g,3.99,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046141_ea_000pns?name=blackberries
 5046145-EA-000,,Garlic,7pk,1.99,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5046145_ea_000pns?name=garlic
+5339759-EA-000,Pams,Pams White Button Mushrooms,400g,3.89,Yes,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5339759_ea_000pns?name=white-button-mushrooms
 5046542-KGM-000,,Bananas,kg,3.59,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046542_kgm_000pns?name=bananas
 5028889-EA-000,,Telegraph Cucumber,ea,1.99,Yes,4 for $5.00,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5028889_ea_000pns?name=telegraph-cucumber
 5039965-KGM-000,,Carrots,kg,2.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5039965_kgm_000pns?name=carrots
@@ -617,13 +613,13 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5264170-EA-000,Pams,Pams Washed White Potatoes,4kg,13.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5264170_ea_000pns?name=washed-white-potatoes
 5039951-KGM-000,,Loose Green Bananas,kg,3.49,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5039951_kgm_000pns?name=loose-green-bananas
 5046447-EA-000,,Pomegranate,ea,3.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046447_ea_000pns?name=pomegranate
-5046550-KGM-000,,Yellow Flesh Peaches,kg,8.99,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046550_kgm_000pns?name=yellow-flesh-peaches
+5046550-KGM-000,,Yellow Flesh Peaches,kg,11.49,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046550_kgm_000pns?name=yellow-flesh-peaches
 5046540-KGM-000,,Apricots,kg,8.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046540_kgm_000pns?name=apricots
 5040708-EA-000,LeaderBrand,LeaderBrand Crispy Salad With Kiwi Dressing,300g,4.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040708_ea_000pns?name=crispy-salad-with-kiwi-dressing
 5040905-EA-000,Pams Fresh,Pams Fresh Tomatoes,700g,3.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040905_ea_000pns?name=tomatoes
 5046524-EA-000,,Chinese Cabbage (Wong Bok),ea,3.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5046524_ea_000pns?name=chinese-cabbage-(wong-bok)
 5081359-EA-000,The Fresh Grower,The Fresh Grower Coriander,100g,3.99,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5081359_ea_000pns?name=coriander
-5040003-EA-000,,Rockmelon,ea,8.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040003_ea_000pns?name=rockmelon
+5040003-EA-000,,Rockmelon,ea,11.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040003_ea_000pns?name=rockmelon
 5040461-EA-000,Pams Fresh,Pams Fresh Baby Cos Lettuce,120g,3.89,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040461_ea_000pns?name=baby-cos-lettuce
 5238474-EA-000,Pams,Pams Asparagus Spears,1pk,3.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5238474_ea_000pns?name=asparagus-spears
 5040673-EA-000,Pams Fresh,Pams Fresh Green & Red Cos Mix,120g,3.89,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040673_ea_000pns?name=green-&-red-cos-mix
@@ -650,6 +646,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5046270-EA-000,Pams Fresh,Pams Fresh Satsuma Mandarins,1kg,5.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046270_ea_000pns?name=satsuma-mandarins
 5045821-EA-000,Driscolls,Driscolls Blueberries,125g,2.89,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5045821_ea_000pns?name=blueberries
 5040748-EA-000,Vital,Vital Immunity Slaw,500g,7.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040748_ea_000pns?name=immunity-slaw
+5087035-EA-000,Taylor Farms,Taylor Farms Asian Chopped Salad Kit,350g,7.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5087035_ea_000pns?name=asian-chopped-salad-kit
 5046777-EA-000,,Pummelo,EA,5.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046777_ea_000pns?name=pummelo
 5040372-EA-000,LeaderBrand,LeaderBrand Value Pack Mesclun,250g,5.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040372_ea_000pns?name=value-pack-mesclun
 5040368-EA-000,Healthy n Fresh,Healthy n Fresh Curry Leaves,60g,3.89,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5040368_ea_000pns?name=curry-leaves
@@ -664,6 +661,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5241265-EA-000,Pams,Pams Carrot Batons,300g,3.79,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5241265_ea_000pns?name=carrot-batons
 5046607-KGM-000,,Nectarines White Flesh,kg,9.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046607_kgm_000pns?name=nectarines-white-flesh
 5039975-EA-000,,Honeydew Melon,ea,8.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5039975_ea_000pns?name=honeydew-melon
+5040417-EA-000,Value,Value Cherries,900g,19.99,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040417_ea_000pns?name=cherries
 5046608-EA-000,,Squash Pumpkin,ea,3.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5046608_ea_000pns?name=squash-pumpkin
 5223608-EA-000,Pams,Pams Green Kiwifruit,680g,9.49,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5223608_ea_000pns?name=green-kiwifruit
 5046018-EA-000,Superb Herb,Superb Herb Basil in Large Pot,1pk,5.49,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5046018_ea_000pns?name=basil-in-large-pot
@@ -672,7 +670,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5046759-EA-000,Superb Herb,Superb Herb Coriander in Large Pot,1pk,5.49,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5046759_ea_000pns?name=coriander-in-large-pot
 5046764-EA-000,Superb Herb,Superb Herb Mint in Large Pot,1pk,5.49,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5046764_ea_000pns?name=mint-in-large-pot
 5039016-KGM-000,,Shallots,kg,11.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5039016_kgm_000pns?name=shallots
-5046544-KGM-000,,Red Cherries,kg,29.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046544_kgm_000pns?name=red-cherries
 5046964-KGM-000,,Island Eggplant,kg,18.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5046964_kgm_000pns?name=island-eggplant
 5046590-KGM-000,,Green Island Okra,kg,18.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5046590_kgm_000pns?name=green-island-okra
 5041280-EA-000,Living Foods,Living Foods Mixed Bean Combo,180g,2.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5041280_ea_000pns?name=mixed-bean-combo
@@ -709,6 +706,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5045924-EA-000,Superb Herb,Superb Herb Cut Oregano,15g,5.29,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5045924_ea_000pns?name=cut-oregano
 5040093-EA-000,,NZ Strawberries,250g,2.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040093_ea_000pns?name=nz-strawberries
 5046326-EA-000,Pams,Pams Peaches,1kg,7.99,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046326_ea_000pns?name=peaches
+5040513-EA-000,,Shanghai Bok Choy,ea,0.99,Yes,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040513_ea_000pns?name=shanghai-bok-choy
 5046807-EA-000,,Gold Kiwifruit,800g,6.99,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046807_ea_000pns?name=gold-kiwifruit
 5270553-EA-000,,Romaine Lettuce,1pk,2.39,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5270553_ea_000pns?name=romaine-lettuce
 5259530-EA-000,Sunburst,Sunburst Classic Tomatoes.,200g,3.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5259530_ea_000pns?name=classic-tomatoes.
@@ -727,13 +725,12 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5040701-EA-000,Yummy Fruit,Yummy Fruit Granny Smith Apples,1.5kg,7.29,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040701_ea_000pns?name=granny-smith-apples
 5040746-EA-000,,Capsicums,4pk,4.29,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040746_ea_000pns?name=capsicums
 5040608-EA-000,Bellaverde,Bellaverde Sweet Stem Broccoli,250g,4.79,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040608_ea_000pns?name=sweet-stem-broccoli
-5088803-EA-000,,Golden Baby Gourmet Potatoes,1.5kg,7.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5088803_ea_000pns?name=golden-baby-gourmet-potatoes
+5088803-EA-000,,Golden Baby Gourmet Potatoes,1.5kg,5.99,Yes,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5088803_ea_000pns?name=golden-baby-gourmet-potatoes
 5040603-EA-000,LeaderBrand,LeaderBrand Beetroot,250g,5.59,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040603_ea_000pns?name=beetroot
 5040555-EA-000,,Perlas Potatoes,700g,3.99,Yes,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040555_ea_000pns?name=perlas-potatoes
 5040500-EA-000,,Radish,200g,4.49,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040500_ea_000pns?name=radish
-5046552-EA-000,,Boysenberry,1pk,14.99,Yes,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5046552_ea_000pns?name=boysenberry
 5040511-EA-000,Yummy Fruit,Yummy Fruit Braeburn Apples,1.5kg,6.29,No,,Fruit & Vegetables,Fruit,https://www.paknsave.co.nz/shop/product/5040511_ea_000pns?name=braeburn-apples
-5089449-EA-000,,Mini Cos Crunchita Lettuce,1pk,2.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5089449_ea_000pns?name=mini-cos-crunchita-lettuce
+5089449-EA-000,,Mini Cos Crunchita Lettuce,2pk,2.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5089449_ea_000pns?name=mini-cos-crunchita-lettuce
 5040707-EA-000,LeaderBrand,LeaderBrand Caesar Salad With Dressing Parmesan & Croutons,250g,4.99,No,,Fruit & Vegetables,Vegetables,https://www.paknsave.co.nz/shop/product/5040707_ea_000pns?name=caesar-salad-with-dressing-parmesan-&-croutons
 5086964-EA-000,,Turmeric,200g,4.99,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5086964_ea_000pns?name=turmeric
 5085632-EA-000,,Small Green Chillis,50g,5.79,No,,Fruit & Vegetables,Fresh Salad & Herbs,https://www.paknsave.co.nz/shop/product/5085632_ea_000pns?name=small-green-chillis
@@ -837,7 +834,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5322807-EA-000,Tegel,Tegel Free Range Oven Ready Homestyle Fresh Chicken,1.5kg,14.79,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5322807_ea_000pns?name=free-range-oven-ready-homestyle-fresh-chicken
 5105651-KGM-000,,Skinless Chicken Breast,kg,13.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5105651_kgm_000pns?name=skinless-chicken-breast
 5101306-KGM-000,,Lamb Shoulder Chops,kg,21.99,No,,"Meat, Poultry & Seafood",Lamb,https://www.paknsave.co.nz/shop/product/5101306_kgm_000pns?name=lamb-shoulder-chops
-5100208-KGM-000,,Chicken Nibbles,kg,5.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5100208_kgm_000pns?name=chicken-nibbles
+5100208-KGM-000,,Chicken Nibbles,kg,10.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5100208_kgm_000pns?name=chicken-nibbles
 5125914-KGM-000,,NZ Beef Prime Mince,kg,22.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5125914_kgm_000pns?name=nz-beef-prime-mince
 5118844-KGM-000,,NZ Chicken Thighs Bone In,kg,7.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5118844_kgm_000pns?name=nz-chicken-thighs-bone-in
 5011576-EA-000,Beehive,Beehive Shoulder Bacon,200g,3.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5011576_ea_000pns?name=shoulder-bacon
@@ -859,7 +856,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5268456-KGM-000,,Vannamei Whole Raw Prawns (Prefrozen),kg,12.88,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5268456_kgm_000pns?name=vannamei-whole-raw-prawns-(prefrozen)
 5119365-KGM-000,,NZ Chicken Wings,kg,10.49,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5119365_kgm_000pns?name=nz-chicken-wings
 5118849-KGM-000,,Beef Corned Silverside,kg,18.49,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5118849_kgm_000pns?name=beef-corned-silverside
-5101400-KGM-000,,NZ Fresh Bone-In Pork Belly,kg,25.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5101400_kgm_000pns?name=nz-fresh-bone-in-pork-belly
 5084510-EA-000,Pams,Pams Streaky Bacon,1kg,17.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5084510_ea_000pns?name=streaky-bacon
 5033086-EA-000,Grandpa's Meat & Bacon Co.,Grandpa's Meat & Bacon Co. Manuka Smoked Streaky Bacon,250g,7.19,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5033086_ea_000pns?name=manuka-smoked-streaky-bacon
 5039343-EA-000,Hellers,Hellers Shaved Manuka Smoked Ham,100g,3.19,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5039343_ea_000pns?name=shaved-manuka-smoked-ham
@@ -884,7 +880,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5012520-EA-000,Verkerks,Verkerks Italian Salami,100g,2.89,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5012520_ea_000pns?name=italian-salami
 5225525-EA-000,Medallion,Medallion Streaky Bacon,800g,16.69,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5225525_ea_000pns?name=streaky-bacon
 5124994-KGM-000,,NZ Pork Hocks,kg,6.99,Yes,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5124994_kgm_000pns?name=nz-pork-hocks
-5103779-KGM-000,,Whole Trevally,kg,9.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5103779_kgm_000pns?name=whole-trevally
+5103779-KGM-000,,Whole Trevally,kg,9.88,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5103779_kgm_000pns?name=whole-trevally
 5037815-EA-000,Pams,Pams Streaky Bacon,500g,9.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5037815_ea_000pns?name=streaky-bacon
 5104061-KGM-000,,NZ Diced Beef,kg,28.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5104061_kgm_000pns?name=nz-diced-beef
 5001005-EA-000,Verkerks,Verkerks Danish Salami,100g,2.89,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5001005_ea_000pns?name=danish-salami
@@ -915,7 +911,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5139623-EA-000,Pams Free Range,Pams Free Range Diced Chicken Breast,450g,8.79,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5139623_ea_000pns?name=diced-chicken-breast
 5105409-KGM-000,,Fresh Bluff Salmon Fillets Skin On Bone In,kg,60.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5105409_kgm_000pns?name=fresh-bluff-salmon-fillets-skin-on-bone-in
 5082985-EA-000,Hellers,Hellers Craft Angus Beef Sausages,6pk,10.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5082985_ea_000pns?name=craft-angus-beef-sausages
-5114800-KGM-000,,Whole Grey Mullet,kg,16.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5114800_kgm_000pns?name=whole-grey-mullet
+5114800-KGM-000,,Whole Grey Mullet,kg,12.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5114800_kgm_000pns?name=whole-grey-mullet
 5100747-KGM-000,,Beef Shin On Bone,kg,17.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5100747_kgm_000pns?name=beef-shin-on-bone
 5106357-KGM-000,Hellers,Hellers Honey Baked Ham,kg,17.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5106357_kgm_000pns?name=honey-baked-ham
 5139624-EA-000,Pams Free Range,Pams Free Range Chicken Mince,450g,8.79,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5139624_ea_000pns?name=chicken-mince
@@ -957,7 +953,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5092474-EA-000,Hellers,Hellers Family Franks,1kg,11.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5092474_ea_000pns?name=family-franks
 5286214-EA-000,Beehive,Beehive Mild Salami Cheddar Cheese & Crackers Stackers,50g,3.89,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5286214_ea_000pns?name=mild-salami-cheddar-cheese-&-crackers-stackers
 5027922-EA-000,Hellers,Hellers Gluten Free Original Sausages,1kg,11.49,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5027922_ea_000pns?name=gluten-free-original-sausages
-5101814-KGM-000,,NZ Ox Heart,kg,11.99,No,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5101814_kgm_000pns?name=nz-ox-heart
 5027009-EA-000,Hellers,Hellers Classic Family Cheerios,1kg,11.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5027009_ea_000pns?name=classic-family-cheerios
 5033079-EA-000,Verkerks,Verkerks Pizza Salami,90g,2.89,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5033079_ea_000pns?name=pizza-salami
 5025730-EA-000,Tegel,Tegel Fresh Free Range Smoked Chicken Breast,300g,13.29,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5025730_ea_000pns?name=fresh-free-range-smoked-chicken-breast
@@ -979,13 +974,14 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5220979-EA-000,Pams,Pams Cracked Pepper Hot Smoked Salmon,150g,13.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5220979_ea_000pns?name=cracked-pepper-hot-smoked-salmon
 5081276-EA-000,Primo Smallgoods,Primo Smallgoods Spanish Chorizo,200g,5.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5081276_ea_000pns?name=spanish-chorizo
 5108716-EA-000,Turk's,Turk's Fresh Free Range Whole Chicken,1.5kg,15.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5108716_ea_000pns?name=fresh-free-range-whole-chicken
-5100723-KGM-000,,Fresh Trevally Fillets,kg,34.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5100723_kgm_000pns?name=fresh-trevally-fillets
+5100723-KGM-000,,Fresh Trevally Fillets,kg,32.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5100723_kgm_000pns?name=fresh-trevally-fillets
 5028258-EA-000,Hellers,Hellers Classic Saveloys,1kg,11.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5028258_ea_000pns?name=classic-saveloys
 5122617-KGM-000,,NZ Whole Arrow Squid (Prefrozen),kg,16.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5122617_kgm_000pns?name=nz-whole-arrow-squid-(prefrozen)
 5268129-EA-000,Hellers,Hellers Craft Sliced Ham Off The Bone,250g,7.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5268129_ea_000pns?name=craft-sliced-ham-off-the-bone
 5252613-EA-000,Harmony,Harmony Beef Smash Burgers,400g,10.79,Yes,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5252613_ea_000pns?name=beef-smash-burgers
 5027004-EA-000,Waitoa,Waitoa Manuka Honey & Rosemary Chicken,1.1kg,14.69,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5027004_ea_000pns?name=manuka-honey-&-rosemary-chicken
 5269886-EA-000,Bostock Brothers,Bostock Brothers 100% Certified Organic Free Range Chicken Nibbles,900g,12.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5269886_ea_000pns?name=100%-certified-organic-free-range-chicken-nibbles
+5115158-KGM-000,,NZ Chicken Feet,kg,7.99,No,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5115158_kgm_000pns?name=nz-chicken-feet
 5019265-EA-000,Hellers,Hellers American Hotdogs,300g,6.39,Yes,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5019265_ea_000pns?name=american-hotdogs
 5269885-EA-000,Bostock Brothers,Bostock Brothers 100% Certified Organic Free Range Chicken Drumsticks,900g,12.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5269885_ea_000pns?name=100%-certified-organic-free-range-chicken-drumsticks
 5090052-EA-000,Hellers,Hellers Spicy Chorizo,150g,5.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5090052_ea_000pns?name=spicy-chorizo
@@ -999,7 +995,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5232417-KGM-000,Beak & Sons,Beak & Sons Tender & Smoky Hickory BBQ Pork Ribs,kg,23.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5232417_kgm_000pns?name=tender-&-smoky-hickory-bbq-pork-ribs
 5107857-KGM-000,New Zealand,New Zealand Premium Lamb Drums,kg,26.99,No,,"Meat, Poultry & Seafood",Lamb,https://www.paknsave.co.nz/shop/product/5107857_kgm_000pns?name=premium-lamb-drums
 5200737-EA-000,Beehive,Beehive Frankfurters,1kg,12.29,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5200737_ea_000pns?name=frankfurters
-5102853-KGM-000,,NZ Ox Liver,kg,6.49,No,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5102853_kgm_000pns?name=nz-ox-liver
 5125755-KGM-000,,NZ Trim Pork Eye Fillet,kg,29.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5125755_kgm_000pns?name=nz-trim-pork-eye-fillet
 5114105-KGM-000,,NZ Trim Pork Schnitzel,kg,23.49,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5114105_kgm_000pns?name=nz-trim-pork-schnitzel
 5108218-KGM-000,,NZ Fresh Whole Chicken,kg,9.99,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5108218_kgm_000pns?name=nz-fresh-whole-chicken
@@ -1007,7 +1002,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5113653-KGM-000,,NZ Ox Cheek,kg,23.99,No,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5113653_kgm_000pns?name=nz-ox-cheek
 5010014-EA-000,Verkerks,Verkerks Mini Danish Salami,300g,10.89,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5010014_ea_000pns?name=mini-danish-salami
 5010546-EA-000,Hutton's,Hutton's Pork Flavoured Luncheon,800g,6.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5010546_ea_000pns?name=pork-flavoured-luncheon
-5106955-KGM-000,,Blue Code Dressed Fresh,kg,32.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5106955_kgm_000pns?name=blue-code-dressed-fresh
 5010016-EA-000,Verkerks,Verkerks Mini Peperoni Salami,300g,10.89,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5010016_ea_000pns?name=mini-peperoni-salami
 5082984-EA-000,Hellers,Hellers Craft Honey Lamb & Rosemary Sausages,6pk,10.99,No,,"Meat, Poultry & Seafood",Lamb,https://www.paknsave.co.nz/shop/product/5082984_ea_000pns?name=craft-honey-lamb-&-rosemary-sausages
 5085461-EA-000,Farmland,Farmland Thin Sliced Hot Pork,100g,4.89,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5085461_ea_000pns?name=thin-sliced-hot-pork
@@ -1030,7 +1024,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5230106-EA-000,First Light,First Light Wagyu Beef Meatballs,400g,13.49,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5230106_ea_000pns?name=wagyu-beef-meatballs
 5242835-EA-000,Harmony Organic,Harmony Organic Premium Beef Mince,400g,15.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5242835_ea_000pns?name=premium-beef-mince
 5112646-KGM-000,,Tulingan Bullet Tuna Whole,kg,9.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5112646_kgm_000pns?name=tulingan-bullet-tuna-whole
-5030890-EA-000,Regal,Regal Cold Smoked Salmon,100g,14.49,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5030890_ea_000pns?name=cold-smoked-salmon
+5030890-EA-000,Regal,Regal Cold Smoked Salmon,100g,12.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5030890_ea_000pns?name=cold-smoked-salmon
 5127123-KGM-000,,NZ Sheep Kidney,kg,22.49,No,,"Meat, Poultry & Seafood",Offal & Bones,https://www.paknsave.co.nz/shop/product/5127123_kgm_000pns?name=nz-sheep-kidney
 5263576-EA-000,Regal,Regal Epicurean Lemon Pepper Hot Smoked Salmon,125g,9.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5263576_ea_000pns?name=epicurean-lemon-pepper-hot-smoked-salmon
 5019831-EA-000,Ghiotti,Ghiotti Salame Milano,70g,8.79,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5019831_ea_000pns?name=salame-milano
@@ -1042,9 +1036,8 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5112451-KGM-000,,NZ Beef Sandwich Steak,kg,25.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5112451_kgm_000pns?name=nz-beef-sandwich-steak
 5264091-EA-000,Hellers,Hellers Craft Country Pork Sausages,6pk,10.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5264091_ea_000pns?name=craft-country-pork-sausages
 5019841-EA-000,Ghiotti,Ghiotti Chorizo Extra,70g,8.79,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5019841_ea_000pns?name=chorizo-extra
-5215960-EA-000,Regal,Regal Manuka Smoked Salmon,2 x 50g,14.49,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5215960_ea_000pns?name=manuka-smoked-salmon
+5215960-EA-000,Regal,Regal Manuka Smoked Salmon,2 x 50g,12.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5215960_ea_000pns?name=manuka-smoked-salmon
 5263025-EA-000,Silver Fern Farms,Silver Fern Farms Grass-Fed Venison Mince,500g,17.29,No,,"Meat, Poultry & Seafood",Venison & Game,https://www.paknsave.co.nz/shop/product/5263025_ea_000pns?name=grass-fed-venison-mince
-5040008-KGM-000,,NZ Diced Pork,kg,19.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5040008_kgm_000pns?name=nz-diced-pork
 5108792-EA-000,OFSG,OFSG Precooked Plain Sausages,1kg,15.39,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5108792_ea_000pns?name=precooked-plain-sausages
 5255702-EA-000,Tonzu,Tonzu Organic Garlic & Chilli Plant-Based Sausages,300g,8.19,No,,"Fridge, Deli & Eggs",Dairy Free & Meat Free,https://www.paknsave.co.nz/shop/product/5255702_ea_000pns?name=organic-garlic-&-chilli-plant-based-sausages
 5003450-EA-000,Verkerks,Verkerks Rookworst Authentic Dutch Smoked Sausage,300g,8.19,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5003450_ea_000pns?name=rookworst-authentic-dutch-smoked-sausage
@@ -1056,7 +1049,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5082988-EA-000,Hellers,Hellers Craft Angus Beef Breakfast Sausages,10pk,10.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5082988_ea_000pns?name=craft-angus-beef-breakfast-sausages
 5263788-EA-000,Foodtalk,Foodtalk Trayed Sliced Lamb,500g,20.49,No,,"Meat, Poultry & Seafood",Lamb,https://www.paknsave.co.nz/shop/product/5263788_ea_000pns?name=trayed-sliced-lamb
 5118754-EA-000,OFSG,OFSG Spicy Chicken Precooked Sausages,1kg,15.39,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5118754_ea_000pns?name=spicy-chicken-precooked-sausages
-5275346-KGM-000,Hutton's,Hutton's Champagne Leg Ham,kg,16.9,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5275346_kgm_000pns?name=champagne-leg-ham
 5110480-KGM-000,,Yellowfin Tuna Loin,kg,48.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5110480_kgm_000pns?name=yellowfin-tuna-loin
 5028158-EA-000,Hellers,Hellers Craft Spanish Chorizo Smoked Sausages,450g,11.49,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5028158_ea_000pns?name=craft-spanish-chorizo-smoked-sausages
 5118981-EA-000,OFSG,OFSG Chicken Tandoori Precooked Sausages,1kg,17.39,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5118981_ea_000pns?name=chicken-tandoori-precooked-sausages
@@ -1086,6 +1078,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5036389-EA-000,Ghiotti,Ghiotti Fiesta Italiana,85g,11.39,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5036389_ea_000pns?name=fiesta-italiana
 5247345-KGM-000,,Cut Mud Crab Small Pre-Frozen,kg,27.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5247345_kgm_000pns?name=cut-mud-crab-small-pre-frozen
 5040741-EA-000,Canterbury Biltong,Canterbury Biltong Air-Dried Chilli Touch Of 'Whoa' Beef Snacks,100g,13.39,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5040741_ea_000pns?name=air-dried-chilli-touch-of-'whoa'-beef-snacks
+5210194-EA-000,First Light,First Light Wagyu Beef Sausages,420g,11.99,Yes,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5210194_ea_000pns?name=wagyu-beef-sausages
 5113982-EA-000,Villani Salumi,Villani Salumi Antipasto Italiano,120g,13.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5113982_ea_000pns?name=antipasto-italiano
 5261421-EA-000,Beak & Sons,Beak & Sons Mellow & Saucy Smoky Maple Pork Belly,600g,22.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5261421_ea_000pns?name=mellow-&-saucy-smoky-maple-pork-belly
 5029339-EA-000,TVI,TVI Surimi Crab Nuggets,500g,8.49,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5029339_ea_000pns?name=surimi-crab-nuggets
@@ -1093,17 +1086,20 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5121548-KGM-000,,NZ Beef Eye Fillet Tails,kg,65.49,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5121548_kgm_000pns?name=nz-beef-eye-fillet-tails
 5218034-KGM-000,,Diced Lamb,kg,39.99,No,,"Meat, Poultry & Seafood",Lamb,https://www.paknsave.co.nz/shop/product/5218034_kgm_000pns?name=diced-lamb
 5082438-EA-000,Villani Salumi,Villani Salumi Sliced Prosciutto,70g,7.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5082438_ea_000pns?name=sliced-prosciutto
+5104500-KGM-000,,NZ Red Cod Fillets,kg,25.99,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5104500_kgm_000pns?name=nz-red-cod-fillets
 5115283-KGM-000,,Black Pudding,kg,19.49,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5115283_kgm_000pns?name=black-pudding
 5026664-EA-000,Santa Bremor,Santa Bremor Herring Fillets In Oil,260g,8.39,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5026664_ea_000pns?name=herring-fillets-in-oil
 5115126-KGM-000,Wilson Hellaby,Wilson Hellaby Beef Tail,Kg,28.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5115126_kgm_000pns?name=beef-tail
 5211932-EA-000,Holland House,Holland House Rollmops,500g,11.39,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5211932_ea_000pns?name=rollmops
-5104344-KGM-000,,NZ Orange Roughy Fillets,kg,44.79,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5104344_kgm_000pns?name=nz-orange-roughy-fillets
+5211939-EA-000,Holland House,Holland House Bismark Herring,500g,11.39,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5211939_ea_000pns?name=bismark-herring
 5211953-KGM-000,,Cocktail Sausages,kg,13.9,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5211953_kgm_000pns?name=cocktail-sausages
 5203730-EA-000,First Light,First Light Perfectly Aged Wagyu Beef Porterhouse,170g,19.49,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5203730_ea_000pns?name=perfectly-aged-wagyu-beef-porterhouse
 5085186-EA-000,Villani Salumi,Villani Salumi Milano Sliced Salami,70g,7.99,Yes,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5085186_ea_000pns?name=milano-sliced-salami
+5102842-KGM-000,Farmland,Farmland Bacon Hocks,kg,12.9,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5102842_kgm_000pns?name=bacon-hocks
 5082151-EA-000,Grandpa's Meat & Bacon Co.,Grandpa's Meat & Bacon Co. Manuka Smoked Champagne Boneless 1/4 Ham,2kg,47.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5082151_ea_000pns?name=manuka-smoked-champagne-boneless-1/4-ham
-5355379-EA-000,Affco,Affco Value Beef Mince,1kg,12.49,Yes,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5355379_ea_000pns?name=value-beef-mince
-5355378-EA-000,Affco,Affco Value Beef Mince,500g,6.24,Yes,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5355378_ea_000pns?name=value-beef-mince
+5356075-EA-000,The Kutai Guy,The Kutai Guy Sweet Chilli Smoked Mussels,150g,11.79,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5356075_ea_000pns?name=sweet-chilli-smoked-mussels
+5355379-EA-000,Affco,Affco Value Beef Mince,1kg,19.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5355379_ea_000pns?name=value-beef-mince
+5355378-EA-000,Affco,Affco Value Beef Mince,500g,9.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5355378_ea_000pns?name=value-beef-mince
 5354424-EA-000,Waitoa,Waitoa Free Range Chicken Manuka Honey & Rosemary Kebabs,330g,9.49,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5354424_ea_000pns?name=free-range-chicken-manuka-honey-&-rosemary-kebabs
 5354088-EA-000,Pams,Pams Classic Pork Sausages,6pk,9.49,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5354088_ea_000pns?name=classic-pork-sausages
 5354087-EA-000,Pams,Pams Classic Beef Sausages,6pk,9.49,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5354087_ea_000pns?name=classic-beef-sausages
@@ -1130,6 +1126,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5350960-EA-000,Top Hat,Top Hat Cocktail Precooked Sausages,850g,7.99,Yes,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5350960_ea_000pns?name=cocktail-precooked-sausages
 5350959-EA-000,Top Hat,Top Hat Classic Pre-Cooked Sausages,1kg,7.99,Yes,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5350959_ea_000pns?name=classic-pre-cooked-sausages
 5350817-EA-000,Bostock Brothers,Bostock Brothers Sweet & Smoky Drumsticks Chicken,900g,15.49,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5350817_ea_000pns?name=sweet-&-smoky-drumsticks-chicken
+5350288-EA-000,Aoraki Smokehouse,Aoraki Smokehouse BBQ & Horopito Dry Rub Hot Smoked Salmon Portion,140g,17.49,No,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5350288_ea_000pns?name=bbq-&-horopito-dry-rub-hot-smoked-salmon-portion
 5349790-EA-000,Hing's,Hing's Vacuum Tofu,330g,3.99,Yes,,"Fridge, Deli & Eggs",Dairy Free & Meat Free,https://www.paknsave.co.nz/shop/product/5349790_ea_000pns?name=vacuum-tofu
 5349347-EA-000,Bird & Barrow,Bird & Barrow Free Range Cheese Crumb Chicken Schnitzel,300g,6.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5349347_ea_000pns?name=free-range-cheese-crumb-chicken-schnitzel
 5349345-EA-000,Bird & Barrow,Bird & Barrow Free Range Rosemary Ciabatta Crumb Chicken Schnitzel,300g,6.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5349345_ea_000pns?name=free-range-rosemary-ciabatta-crumb-chicken-schnitzel
@@ -1142,6 +1139,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5345600-EA-000,Hellers,Hellers Street Eats Philly Cheese Loaded Dogs,4pk,7.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5345600_ea_000pns?name=street-eats-philly-cheese-loaded-dogs
 5345599-EA-000,Hellers,Hellers Street Eats Jalapeno & Cheese Loaded Dogs,4pk,7.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5345599_ea_000pns?name=street-eats-jalapeno-&-cheese-loaded-dogs
 5345597-EA-000,Hellers,Hellers Street Eats Barbecue Pork Loaded Dogs,4pk,7.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5345597_ea_000pns?name=street-eats-barbecue-pork-loaded-dogs
+5345341-EA-000,Hellers,Hellers Craft Lil' Brats Chicken & Herb Sausage,450g,8.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5345341_ea_000pns?name=craft-lil'-brats-chicken-&-herb-sausage
 5345339-EA-000,Hellers,Hellers Craft Lil' Brats Classic Sausage,450g,8.99,No,,"Meat, Poultry & Seafood","Mince, Sausages & Meatballs",https://www.paknsave.co.nz/shop/product/5345339_ea_000pns?name=craft-lil'-brats-classic-sausage
 5344530-EA-000,United Fish Co,United Fish Co Tangyang Crispy Squid,1kg,22.99,Yes,,"Meat, Poultry & Seafood",Seafood,https://www.paknsave.co.nz/shop/product/5344530_ea_000pns?name=tangyang-crispy-squid
 5344448-EA-000,Hellers,Hellers Shredded Roast Chicken,250g,10.49,No,,"Meat, Poultry & Seafood",Deli Meats,https://www.paknsave.co.nz/shop/product/5344448_ea_000pns?name=shredded-roast-chicken
@@ -1199,7 +1197,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5316462-EA-000,Pams,Pams Sweet & Smokey Pork Mini Meatballs,400g,8.99,No,,"Meat, Poultry & Seafood",Pork & Ham,https://www.paknsave.co.nz/shop/product/5316462_ea_000pns?name=sweet-&-smokey-pork-mini-meatballs
 5316410-EA-000,Pams,Pams Spiced Beef Mini Meatballs,400g,8.99,No,,"Meat, Poultry & Seafood",Beef,https://www.paknsave.co.nz/shop/product/5316410_ea_000pns?name=spiced-beef-mini-meatballs
 5316220-KGM-000,,Sliced Hot Pork Pre-Pack,kg,69.5,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5316220_kgm_000pns?name=sliced-hot-pork-pre-pack
-5316218-KGM-000,,Sliced Hot Beef Pre-Pack,kg,69.5,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5316218_kgm_000pns?name=sliced-hot-beef-pre-pack
 5314901-EA-000,Tegel,Tegel Free Range Crunchy Chicken Burgers,4pk,8.79,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5314901_ea_000pns?name=free-range-crunchy-chicken-burgers
 5314900-EA-000,Tegel,Tegel Free Range Chargrill Chicken Steaks,4pk,8.79,No,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5314900_ea_000pns?name=free-range-chargrill-chicken-steaks
 5314898-EA-000,Tegel,Tegel Free Range Satay Flavoured Chicken Kebabs,6pk,7.99,Yes,,"Meat, Poultry & Seafood",Chicken & Poultry,https://www.paknsave.co.nz/shop/product/5314898_ea_000pns?name=free-range-satay-flavoured-chicken-kebabs
@@ -1323,7 +1320,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5281167-EA-000,Rise N Shine,Rise N Shine Colony Caged Eggs Size 8,10pk,6.99,No,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5281167_ea_000pns?name=colony-caged-eggs-size-8
 5010693-EA-000,Anchor,Anchor Calci-Yum Chocolate Flavour Milk,250ml,1.29,No,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5010693_ea_000pns?name=calci-yum-chocolate-flavour-milk
 5000523-EA-000,Anchor,Anchor Lite Milk,2l,5.58,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5000523_ea_000pns?name=lite-milk
-5256998-EA-000,Farmer Brown,Farmer Brown Cage-Free Barn Size 6 Eggs,12pk,5.99,Yes,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5256998_ea_000pns?name=cage-free-barn-size-6-eggs
+5256998-EA-000,Farmer Brown,Farmer Brown Cage-Free Barn Size 6 Eggs,12pk,6.99,Yes,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5256998_ea_000pns?name=cage-free-barn-size-6-eggs
 5023568-EA-000,Woodland,Woodland Free Range Size 6 Eggs,10pk,8.99,No,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5023568_ea_000pns?name=free-range-size-6-eggs
 5037034-EA-000,Anchor,Anchor Uno Squeezie Smooth Strawberry Yoghurt,100g,1.79,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5037034_ea_000pns?name=uno-squeezie-smooth-strawberry-yoghurt
 5000519-EA-000,Anchor,Anchor Calci + Trim Milk,2l,6.7,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5000519_ea_000pns?name=calci-+-trim-milk
@@ -1443,7 +1440,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5017792-EA-000,Anchor,Anchor Lite Milk,3l,8.38,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5017792_ea_000pns?name=lite-milk
 5012580-EA-000,Flora,Flora Buttery Spread,500g,4.59,No,,"Fridge, Deli & Eggs",Butter & Margarine,https://www.paknsave.co.nz/shop/product/5012580_ea_000pns?name=buttery-spread
 5278183-EA-000,Anchor,Anchor Calci-Yum Tripilicious Flavoured Dairy Food,6 x 125g,5.39,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5278183_ea_000pns?name=calci-yum-tripilicious-flavoured-dairy-food
-5027126-EA-000,Meadow Fresh,Meadow Fresh Calci Strong Choc-O-Block Flavoured Milk,2l,4.99,Yes,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5027126_ea_000pns?name=calci-strong-choc-o-block-flavoured-milk
+5027126-EA-000,Meadow Fresh,Meadow Fresh Calci Strong Choc-O-Block Flavoured Milk,2l,7.39,No,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5027126_ea_000pns?name=calci-strong-choc-o-block-flavoured-milk
 5016868-EA-000,Yoplait,Yoplait Greek Style Natural Lite Yoghurt,1kg,5.49,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5016868_ea_000pns?name=greek-style-natural-lite-yoghurt
 5221912-EA-000,Turkish Bread,Turkish Bread Garlic Naan Bread,2pk,5.49,No,,"Fridge, Deli & Eggs","Chilled Pasta, Pizza & Garlic Bread",https://www.paknsave.co.nz/shop/product/5221912_ea_000pns?name=garlic-naan-bread
 5081217-EA-000,Yoplait,Yoplait With Real Blueberry Yoghurt,1kg,5.99,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5081217_ea_000pns?name=with-real-blueberry-yoghurt
@@ -1616,10 +1613,9 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5013045-EA-000,Country Goodness,Country Goodness Sour Cream & Chives Dip,250g,3.99,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5013045_ea_000pns?name=sour-cream-&-chives-dip
 5010254-EA-000,Flora,Flora Light Spread,500g,4.59,No,,"Fridge, Deli & Eggs",Butter & Margarine,https://www.paknsave.co.nz/shop/product/5010254_ea_000pns?name=light-spread
 5010428-EA-000,Tatua,Tatua Chocolate Mousse,250g,5.69,Yes,,"Fridge, Deli & Eggs","Cream, Custard & Desserts",https://www.paknsave.co.nz/shop/product/5010428_ea_000pns?name=chocolate-mousse
-5255602-EA-000,Lewis Road Creamery,Lewis Road Creamery Homogenised Jersey Milk,1.5l,6.59,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5255602_ea_000pns?name=homogenised-jersey-milk
 5217519-EA-000,Dairyworks,Dairyworks Tasty Natural Cheese Sticks,200g,5.99,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5217519_ea_000pns?name=tasty-natural-cheese-sticks
 5022800-EA-000,Dairyworks,Dairyworks Edam Natural Cheese & Crackers,120g,5.99,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5022800_ea_000pns?name=edam-natural-cheese-&-crackers
-5027124-EA-000,Meadow Fresh,Meadow Fresh Calci Strong Super Strawberry Fresh Flavoured Milk,2l,4.99,Yes,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5027124_ea_000pns?name=calci-strong-super-strawberry-fresh-flavoured-milk
+5027124-EA-000,Meadow Fresh,Meadow Fresh Calci Strong Super Strawberry Fresh Flavoured Milk,2l,7.39,No,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5027124_ea_000pns?name=calci-strong-super-strawberry-fresh-flavoured-milk
 5037936-EA-000,Spring Blue,Spring Blue Natural Cow Feta Cheese,170g,5.39,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5037936_ea_000pns?name=natural-cow-feta-cheese
 5020175-EA-000,Lewis Road Creamery,Lewis Road Creamery Premium New Zealand Lightly Salted Butter,250g,7.69,Yes,,"Fridge, Deli & Eggs",Butter & Margarine,https://www.paknsave.co.nz/shop/product/5020175_ea_000pns?name=premium-new-zealand-lightly-salted-butter
 5209037-EA-000,Big Ben,Big Ben XXL Steak & Double Cheese Pie,210g,3.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5209037_ea_000pns?name=xxl-steak-&-double-cheese-pie
@@ -1694,7 +1690,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5101144-EA-000,Lewis Road Creamery,Lewis Road Creamery Organic Single Cream,300ml,4.59,No,,"Fridge, Deli & Eggs","Cream, Custard & Desserts",https://www.paknsave.co.nz/shop/product/5101144_ea_000pns?name=organic-single-cream
 5012058-EA-000,Biofarm,Biofarm Acidophilus Organic Yoghurt,1l,8.89,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5012058_ea_000pns?name=acidophilus-organic-yoghurt
 5221911-EA-000,Turkish Bread,Turkish Bread Classic Naan Bread,2pk,5.49,No,,"Fridge, Deli & Eggs","Chilled Pasta, Pizza & Garlic Bread",https://www.paknsave.co.nz/shop/product/5221911_ea_000pns?name=classic-naan-bread
-5094737-EA-000,Dairyworks,Dairyworks Edam Natural Cheese & Crackers,10pk,12.39,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5094737_ea_000pns?name=edam-natural-cheese-&-crackers
+5094737-EA-000,Dairyworks,Dairyworks Edam Natural Cheese & Crackers,10 x 30g,12.39,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5094737_ea_000pns?name=edam-natural-cheese-&-crackers
 5036991-EA-000,Emborg,Emborg Swiss Cheese Slices,150g,5.69,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5036991_ea_000pns?name=swiss-cheese-slices
 5007669-EA-000,Delmaine,Delmaine Basil Pesto,325g,14.19,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5007669_ea_000pns?name=basil-pesto
 5286097-EA-000,The Good Taste Co.,The Good Taste Co. Homestyle Country Chicken Soup,500g,6.99,No,,Pantry,Canned Foods & Packets,https://www.paknsave.co.nz/shop/product/5286097_ea_000pns?name=homestyle-country-chicken-soup
@@ -1704,7 +1700,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5022866-EA-000,Dairyworks,Dairyworks Colby Natural Cheese,250g,5.99,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5022866_ea_000pns?name=colby-natural-cheese
 5025817-EA-000,Delmaine,Delmaine Carbonara Pasta Sauce,325g,6.59,No,,Pantry,"Cooking Sauces, Stocks & Marinades",https://www.paknsave.co.nz/shop/product/5025817_ea_000pns?name=carbonara-pasta-sauce
 5027493-EA-000,Artisano,Artisano Thai Chicken & Corn Soup,500g,5.49,No,,Pantry,Canned Foods & Packets,https://www.paknsave.co.nz/shop/product/5027493_ea_000pns?name=thai-chicken-&-corn-soup
-5094738-EA-000,Dairyworks,Dairyworks Tasty Natural Cheese & Crackers,300g,12.39,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5094738_ea_000pns?name=tasty-natural-cheese-&-crackers
+5094738-EA-000,Dairyworks,Dairyworks Tasty Natural Cheese & Crackers,10 x 30g,12.39,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5094738_ea_000pns?name=tasty-natural-cheese-&-crackers
 5087082-EA-000,Ceres Organics,Ceres Organics Organic Sauerkraut,680g,7.49,No,,Pantry,"Table Sauces, Dressings & Condiments",https://www.paknsave.co.nz/shop/product/5087082_ea_000pns?name=organic-sauerkraut
 5275495-EA-000,Fresh To Go,Fresh To Go Ready To Eat Tangyslaw,200g,3.29,Yes,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275495_ea_000pns?name=ready-to-eat-tangyslaw
 5007965-EA-000,Emborg,Emborg Danablu Blue Cheese,100g,5.19,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5007965_ea_000pns?name=danablu-blue-cheese
@@ -1770,6 +1766,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5012721-EA-000,Rolling Meadow,Rolling Meadow Tasty Cheese Block,500g,10.49,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5012721_ea_000pns?name=tasty-cheese-block
 5017882-EA-000,Lisa's,Lisa's Mediterranean Falafel Mix,400g,7.49,No,,"Fridge, Deli & Eggs",Dairy Free & Meat Free,https://www.paknsave.co.nz/shop/product/5017882_ea_000pns?name=mediterranean-falafel-mix
 5011822-EA-000,Delmaine,Delmaine Pomodoro Pasta Sauce,325g,5.59,No,,Pantry,"Cooking Sauces, Stocks & Marinades",https://www.paknsave.co.nz/shop/product/5011822_ea_000pns?name=pomodoro-pasta-sauce
+5029435-EA-000,Talley's,Talley's Original Greenshell Mussels,375g,7.99,No,,"Fridge, Deli & Eggs",Deli Meats & Smoked Fish,https://www.paknsave.co.nz/shop/product/5029435_ea_000pns?name=original-greenshell-mussels
 5266045-EA-000,Fernglen Farm,Fernglen Farm Pure New Zealand A2 Sheep Milk,1l,8.39,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5266045_ea_000pns?name=pure-new-zealand-a2-sheep-milk
 5275498-EA-000,Fresh To Go,Fresh To Go Ready To Eat Rice Salad,200g,3.29,Yes,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275498_ea_000pns?name=ready-to-eat-rice-salad
 5024793-EA-000,Leggo's,Leggo's Sundried Tomato Pesto,190g,5.89,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5024793_ea_000pns?name=sundried-tomato-pesto
@@ -1797,14 +1794,12 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5275501-EA-000,Fresh To Go,Fresh To Go Ready To Eat Bean Salad,200g,3.29,Yes,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275501_ea_000pns?name=ready-to-eat-bean-salad
 5269379-EA-000,The Baker's Son,The Baker's Son Mince & Cheese Pie,200g,5.79,Yes,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5269379_ea_000pns?name=mince-&-cheese-pie
 5032492-EA-000,Turkish Kitchen,Turkish Kitchen Roasted Beetroot & Feta With Fresh Thyme Dip,180g,4.99,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5032492_ea_000pns?name=roasted-beetroot-&-feta-with-fresh-thyme-dip
-5041879-EA-000,,Family Mince Pie,1pk,9.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5041879_ea_000pns?name=family-mince-pie
 5213502-EA-000,Zenzo,Zenzo Dairy Free Cheddar Cheese Alternative,250g,6.69,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5213502_ea_000pns?name=dairy-free-cheddar-cheese-alternative
 5090798-EA-000,Living Goodness,Living Goodness Sassy Sauerkraut,500g,12.39,Yes,,Pantry,"Table Sauces, Dressings & Condiments",https://www.paknsave.co.nz/shop/product/5090798_ea_000pns?name=sassy-sauerkraut
 5001067-EA-000,Kapiti,Kapiti Baby Kikorangi Triple Cream Blue Cheese,200g,13.79,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5001067_ea_000pns?name=baby-kikorangi-triple-cream-blue-cheese
 5217038-EA-000,Zanetti,Zanetti Parmesan Reggiano,200g,15.69,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5217038_ea_000pns?name=parmesan-reggiano
 5225992-EA-000,Gluten Freedom,Gluten Freedom Fancier Sourdough Pizza Bases,400g,8.29,No,,"Fridge, Deli & Eggs","Chilled Pasta, Pizza & Garlic Bread",https://www.paknsave.co.nz/shop/product/5225992_ea_000pns?name=fancier-sourdough-pizza-bases
 5255720-EA-000,Zenzo,Zenzo Dairy Free Mozzarella Cheese Alternative,250g,6.69,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5255720_ea_000pns?name=dairy-free-mozzarella-cheese-alternative
-5014924-EA-000,La Baguette,La Baguette Spinach & Feta Deli Quiche,510g,10.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5014924_ea_000pns?name=spinach-&-feta-deli-quiche
 5120132-EA-000,,Bacon & Egg Family Slab Pie,ea,22.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5120132_ea_000pns?name=bacon-&-egg-family-slab-pie
 5275505-EA-000,Fresh To Go,Fresh To Go Ready To Eat Potato & Egg Salad,200g,4.19,Yes,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275505_ea_000pns?name=ready-to-eat-potato-&-egg-salad
 5203554-EA-000,Food Snob,Food Snob French Brie Cheese,200g,10.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5203554_ea_000pns?name=french-brie-cheese
@@ -1833,7 +1828,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5094115-EA-000,Cyclops,Cyclops Thick & Creamy Natural Yoghurt,750g,5.49,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5094115_ea_000pns?name=thick-&-creamy-natural-yoghurt
 5275718-EA-000,Fresh To Go,Fresh To Go Ready To Eat Baby Potato Salad,400g,5.89,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275718_ea_000pns?name=ready-to-eat-baby-potato-salad
 5275512-EA-000,Fresh To Go,Fresh To Go Ready To Eat Potato & Egg Salad,600g,10.89,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5275512_ea_000pns?name=ready-to-eat-potato-&-egg-salad
-5111129-EA-000,,Mince & Cheese Pie,2pk,9.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5111129_ea_000pns?name=mince-&-cheese-pie
 5252808-EA-000,Meyer,Meyer Fenugreek Cheese,130g,8.59,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5252808_ea_000pns?name=fenugreek-cheese
 5252873-EA-000,Meyer,Meyer Maasdam Cheese,130g,8.59,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5252873_ea_000pns?name=maasdam-cheese
 5114286-EA-000,,Steak N Cheese Pie,2pk,9.99,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5114286_ea_000pns?name=steak-n-cheese-pie
@@ -1866,7 +1860,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5267723-EA-000,Easiyo,Easiyo Black Yoghurt Maker & Jar,ea,25.39,No,,Pantry,Desserts,https://www.paknsave.co.nz/shop/product/5267723_ea_000pns?name=black-yoghurt-maker-&-jar
 5084024-EA-000,Bertagni,Bertagni Porcini Mushroom Tortellini,250g,8.49,No,,Pantry,"Pasta, Rice & Noodles",https://www.paknsave.co.nz/shop/product/5084024_ea_000pns?name=porcini-mushroom-tortellini
 5005182-EA-000,Healtheries,Healtheries 100% Pure Goat's Milk Powder,450g,37.19,No,,"Fridge, Deli & Eggs",Milk,https://www.paknsave.co.nz/shop/product/5005182_ea_000pns?name=100%-pure-goat's-milk-powder
-5283483-EA-000,Simply Dinner,Simply Dinner Honey Soy Chicken Noodles Meal Kit Serve 4,EA,28.0,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5283483_ea_000pns?name=honey-soy-chicken-noodles-meal-kit-serve-4
 5102573-EA-000,Swiss Deli,Swiss Deli Fine Liver Pate,240g,9.89,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5102573_ea_000pns?name=fine-liver-pate
 5224861-EA-000,Obela,Obela Garnished Beetroot Hommus,220g,3.99,Yes,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5224861_ea_000pns?name=garnished-beetroot-hommus
 5104251-EA-000,Swiss Deli,Swiss Deli Coarse Liver Pate,240g,9.89,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5104251_ea_000pns?name=coarse-liver-pate
@@ -1887,7 +1880,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5351973-EA-000,Lisa's,Lisa's Protein Packed Roasted Romesco Dip,200g,5.69,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351973_ea_000pns?name=protein-packed-roasted-romesco-dip
 5351968-EA-000,Turkish Kitchen,Turkish Kitchen Manuka Smoked Garlic Hummus Dip Tub,380g,5.99,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351968_ea_000pns?name=manuka-smoked-garlic-hummus-dip-tub
 5351967-EA-000,Seasons Gourmet,Seasons Gourmet Bietola Rossa Layered Dip,140g,5.49,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351967_ea_000pns?name=bietola-rossa-layered-dip
-5351966-EA-000,Seasons Gourmet,Seasons Gourmet Mexicano Layered Dip,140g,5.49,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351966_ea_000pns?name=mexicano-layered-dip
 5351926-EA-000,YoPRO,YoPRO Strawberry Yoghurt,160g,3.69,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351926_ea_000pns?name=strawberry-yoghurt
 5351924-EA-000,YoPRO,YoPRO Perform Mango Passionfruit Yoghurt Pouch,175g,3.39,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351924_ea_000pns?name=perform-mango-passionfruit-yoghurt-pouch
 5351920-EA-000,YoPRO,YoPRO Mixed Berries Yoghurt Pouch,150g,3.69,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351920_ea_000pns?name=mixed-berries-yoghurt-pouch
@@ -1899,9 +1891,11 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5351822-EA-000,Doritos,Doritos Cheese Supreme Flavoured Dip,200g,3.89,Yes,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351822_ea_000pns?name=cheese-supreme-flavoured-dip
 5351818-EA-000,Doritos,Doritos Cool Ranch Flavoured Dip,200g,3.89,Yes,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5351818_ea_000pns?name=cool-ranch-flavoured-dip
 5351650-EA-000,Cathedral Cove Naturals,Cathedral Cove Naturals Naturals Coconut Yoghurt,990g,9.99,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351650_ea_000pns?name=naturals-coconut-yoghurt
+5351646-EA-000,The Collective,The Collective More Than Protein Choc Sundae Greek Yoghurt Pouch,140g,2.59,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351646_ea_000pns?name=more-than-protein-choc-sundae-greek-yoghurt-pouch
 5351645-EA-000,The Collective,The Collective More Than Protein Choc Sundae Greek Yoghurt,850g,6.99,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351645_ea_000pns?name=more-than-protein-choc-sundae-greek-yoghurt
 5351644-EA-000,The Collective,The Collective Splitz Choc Choc Choc Epic Greek Yoghurt,140g,3.29,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351644_ea_000pns?name=splitz-choc-choc-choc-epic-greek-yoghurt
 5351643-EA-000,Anchor,Anchor Protein+ Mango Greek Style Yoghurt,950g,8.69,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5351643_ea_000pns?name=protein+-mango-greek-style-yoghurt
+5351075-EA-000,Belton Farms,Belton Farms Foxes Trio Cheese,300g,14.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5351075_ea_000pns?name=foxes-trio-cheese
 5350654-EA-000,Coombe Castle,Coombe Castle Majestic Green Caremelised Onion Cheddar Cheese,150g,8.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5350654_ea_000pns?name=majestic-green-caremelised-onion-cheddar-cheese
 5349791-EA-000,Hing's,Hing's Organic Tofu,330g,5.19,No,,"Fridge, Deli & Eggs",Dairy Free & Meat Free,https://www.paknsave.co.nz/shop/product/5349791_ea_000pns?name=organic-tofu
 5349695-EA-000,Nuttelex,Nuttelex Olive Table Spread,500g,4.49,Yes,,"Fridge, Deli & Eggs",Butter & Margarine,https://www.paknsave.co.nz/shop/product/5349695_ea_000pns?name=olive-table-spread
@@ -1925,7 +1919,10 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5346371-EA-000,Moogurt,Moogurt Mighty Banana Toffee Yoghurt,135g,1.79,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346371_ea_000pns?name=mighty-banana-toffee-yoghurt
 5346370-EA-000,Moogurt,Moogurt Mighty Vanilla Frost Yoghurt,135g,1.79,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346370_ea_000pns?name=mighty-vanilla-frost-yoghurt
 5346368-EA-000,Moogurt,Moogurt Mighty Choco Berry Yoghurt,135g,1.79,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346368_ea_000pns?name=mighty-choco-berry-yoghurt
+5346151-EA-000,Chobani,Chobani Greek Natural Light Authentic Strained Yoghurt,907g,7.49,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346151_ea_000pns?name=greek-natural-light-authentic-strained-yoghurt
 5346146-EA-000,Chobani,Chobani Triple Choc Brownie Yoghurt Flip,140g,3.59,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346146_ea_000pns?name=triple-choc-brownie-yoghurt-flip
+5346145-EA-000,Kashish,Kashish Full Cream Natural Yogurt,750g,3.59,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346145_ea_000pns?name=full-cream-natural-yogurt
+5346144-EA-000,Kashish,Kashish Full Cream Natural Yoghurt,2kg,8.89,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5346144_ea_000pns?name=full-cream-natural-yoghurt
 5345992-EA-000,The Collective,The Collective Splitz Churro Greek Yoghurt,140g,3.29,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5345992_ea_000pns?name=splitz-churro-greek-yoghurt
 5345269-EA-000,Fresh 'n Fruity,Fresh 'n Fruity Greek Summer Fruits Thick 'n Creamy Yoghurt,125g,2.49,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5345269_ea_000pns?name=greek-summer-fruits-thick-'n-creamy-yoghurt
 5345268-EA-000,Fresh 'n Fruity,Fresh 'n Fruity Greek Vanilla Thick 'n Creamy Yoghurt,125g,2.49,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5345268_ea_000pns?name=greek-vanilla-thick-'n-creamy-yoghurt
@@ -1959,6 +1956,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5340665-EA-000,Superb,Superb Tasty Alternative Dairy-free Cheese Block,1kg,9.89,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5340665_ea_000pns?name=tasty-alternative-dairy-free-cheese-block
 5340663-EA-000,Superb,Superb Edam Alternative Dairy-free Cheese Block,1kg,9.89,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5340663_ea_000pns?name=edam-alternative-dairy-free-cheese-block
 5340616-EA-000,Lisa's,Lisa's Caramelised Onion Hummus With Lemon & Rosemary,380g,5.99,Yes,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5340616_ea_000pns?name=caramelised-onion-hummus-with-lemon-&-rosemary
+5340602-EA-000,Chobani,Chobani Greek Raspberry Yoghurt,160g,2.89,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5340602_ea_000pns?name=greek-raspberry-yoghurt
 5340601-EA-000,Chobani,Chobani Fit Strawberry Yoghurt,160g,2.49,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5340601_ea_000pns?name=fit-strawberry-yoghurt
 5340562-EA-000,Raglan Food Co,Raglan Food Co Sun-Kissed Strawberry Dairy-Free Coconut Yoghurt,700g,10.89,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5340562_ea_000pns?name=sun-kissed-strawberry-dairy-free-coconut-yoghurt
 5340554-EA-000,Turkish Kitchen,Turkish Kitchen Feta and Chilli Jam With Red Peppers Dip,180g,4.99,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5340554_ea_000pns?name=feta-and-chilli-jam-with-red-peppers-dip
@@ -2038,7 +2036,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5328756-EA-000,The Collective,The Collective More Than Protein Natural Greek Yoghurt,850g,6.99,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5328756_ea_000pns?name=more-than-protein-natural-greek-yoghurt
 5328755-EA-000,The Collective,The Collective More Than Protein Vanilla Bean Greek Yoghurt,850g,6.99,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5328755_ea_000pns?name=more-than-protein-vanilla-bean-greek-yoghurt
 5328362-EA-000,The Collective,The Collective More Than Protein Vanilla Bean Yoghurt Pouch,140g,2.59,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5328362_ea_000pns?name=more-than-protein-vanilla-bean-yoghurt-pouch
-5328335-EA-000,Cathedral Cove Naturals,Cathedral Cove Naturals Superfood Berry Coconut Yoghurt,500g,5.99,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5328335_ea_000pns?name=superfood-berry-coconut-yoghurt
 5327899-EA-000,Delmaine,Delmaine Egg Spaghetti Pasta,250g,3.89,No,,Pantry,"Pasta, Rice & Noodles",https://www.paknsave.co.nz/shop/product/5327899_ea_000pns?name=egg-spaghetti-pasta
 5327853-EA-000,Fresh To Go,Fresh To Go Ready To Eat Chicken Pesto Pasta,400g,12.19,No,,"Fridge, Deli & Eggs",Chilled Soups & Ready Meals,https://www.paknsave.co.nz/shop/product/5327853_ea_000pns?name=ready-to-eat-chicken-pesto-pasta
 5327786-EA-000,Rana,Rana Filled Gnocchi Garlic & Mozzarella Pasta,280g,7.99,No,,Pantry,"Pasta, Rice & Noodles",https://www.paknsave.co.nz/shop/product/5327786_ea_000pns?name=filled-gnocchi-garlic-&-mozzarella-pasta
@@ -2113,12 +2110,13 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5309531-EA-000,Farmer Brown,Farmer Brown Fresh Colony Caged Size 7 Eggs,6pk,4.89,No,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5309531_ea_000pns?name=fresh-colony-caged-size-7-eggs
 5309530-EA-000,Farmer Brown,Farmer Brown Fresh Colony Caged Size 7 Eggs,18pk,11.49,No,,"Fridge, Deli & Eggs",Eggs,https://www.paknsave.co.nz/shop/product/5309530_ea_000pns?name=fresh-colony-caged-size-7-eggs
 5309373-EA-000,Kapiti,Kapiti Kahotea Extra Creamy Brie Cheese,160g,7.99,Yes,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5309373_ea_000pns?name=kahotea-extra-creamy-brie-cheese
-5308877-EA-000,Rutherford & Meyer,Rutherford & Meyer Pinot & Plum Fruit Paste,100g,6.79,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5308877_ea_000pns?name=pinot-&-plum-fruit-paste
 5308720-EA-000,Pams,Pams Classic Camembert Cheese,125g,3.19,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5308720_ea_000pns?name=classic-camembert-cheese
 5308714-EA-000,Pams,Pams Classic Brie Cheese,125g,3.19,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5308714_ea_000pns?name=classic-brie-cheese
 5308588-EA-000,Obela,Obela Single Tzatziki Classic,3 x 60g,3.79,No,,"Fridge, Deli & Eggs","Dips, Hummus & Antipasti",https://www.paknsave.co.nz/shop/product/5308588_ea_000pns?name=single-tzatziki-classic
 5307956-EA-000,Boss,Boss Iced Caramel Latte Coffee,237ml,2.79,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5307956_ea_000pns?name=iced-caramel-latte-coffee
 5307198-EA-000,Cyclops,Cyclops Natural Lactose Free Yoghurt,750g,5.49,Yes,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5307198_ea_000pns?name=natural-lactose-free-yoghurt
+5306817-EA-000,Rolling Meadow,Rolling Meadow Grated Cheddar Cheese,500g,8.39,No,,"Fridge, Deli & Eggs",Cheese,https://www.paknsave.co.nz/shop/product/5306817_ea_000pns?name=grated-cheddar-cheese
+5306107-EA-000,Meadow Fresh,Meadow Fresh Blueberry Yoghurt Pouch,70g,1.79,No,,"Fridge, Deli & Eggs",Yoghurt,https://www.paknsave.co.nz/shop/product/5306107_ea_000pns?name=blueberry-yoghurt-pouch
 5092911-EA-000,Pams Value,Pams Value White Toast Fresh Sliced Bread,600g,2.07,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5092911_ea_000pns?name=white-toast-fresh-sliced-bread
 5009506-EA-000,Tip Top,Tip Top Supersoft White Toast Bread,700g,3.99,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5009506_ea_000pns?name=supersoft-white-toast-bread
 5233712-EA-000,Pams Value,Pams Value Wheatmeal Toast Fresh Sliced Bread,600g,2.07,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5233712_ea_000pns?name=wheatmeal-toast-fresh-sliced-bread
@@ -2286,8 +2284,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5123664-EA-000,,Lemon Farmhouse Loaf,ea,5.49,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5123664_ea_000pns?name=lemon-farmhouse-loaf
 5017284-EA-000,Kea Cookies,Kea Cookies Gluten Free Vegan Delicious Homestyle Choc Chip Cookies,250g,6.99,No,,Pantry,Biscuits & Crackers,https://www.paknsave.co.nz/shop/product/5017284_ea_000pns?name=gluten-free-vegan-delicious-homestyle-choc-chip-cookies
 5106052-EA-000,,Shortbread Cookies,8pk,4.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5106052_ea_000pns?name=shortbread-cookies
-5109817-EA-000,,Mock Cream Donut,4pk,6.29,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5109817_ea_000pns?name=mock-cream-donut
-5090807-EA-000,Gilles,Gilles Chocolate Chip Cookies,8pk,4.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5090807_ea_000pns?name=chocolate-chip-cookies
+5095818-EA-000,,Date Scones,4pk,4.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5095818_ea_000pns?name=date-scones
 5004278-EA-000,Cowell's,Cowell's Mini Pavlovas,6pk,10.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5004278_ea_000pns?name=mini-pavlovas
 5082793-EA-000,Cowell's,Cowell's Pavlova,300g,13.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5082793_ea_000pns?name=pavlova
 5217314-EA-000,,Cinnamon Donuts,8pk,6.99,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5217314_ea_000pns?name=cinnamon-donuts
@@ -2317,6 +2314,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5215831-EA-000,Pams Gluten Free,Pams Gluten Free Fruit Mince Tarts,8pk,8.49,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5215831_ea_000pns?name=fruit-mince-tarts
 5231076-EA-000,,Small White Chocolate Mousse,1pk,4.49,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5231076_ea_000pns?name=small-white-chocolate-mousse
 5220748-EA-000,,White Chocolate & Macadamia Nut Biscuits,20pk,9.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5220748_ea_000pns?name=white-chocolate-&-macadamia-nut-biscuits
+5110117-EA-000,,Unfilled Half Chocolate Log,ea,6.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5110117_ea_000pns?name=unfilled-half-chocolate-log
 5233198-EA-000,,Round Wholemeal Rolls,6pk,3.49,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5233198_ea_000pns?name=round-wholemeal-rolls
 5211618-EA-000,,M&Ms Cookies,20pk,9.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5211618_ea_000pns?name=m&ms-cookies
 5214743-EA-000,,Mixed Scones,4pk,4.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5214743_ea_000pns?name=mixed-scones
@@ -2333,6 +2331,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5350982-EA-000,Tip Top,Tip Top Supersoft Plus Protein Power Wholemeal Toast Bread,650g,4.19,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5350982_ea_000pns?name=supersoft-plus-protein-power-wholemeal-toast-bread
 5350981-EA-000,Tip Top,Tip Top Supersoft Plus Fibre Fix White Toast Bread,650g,4.19,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5350981_ea_000pns?name=supersoft-plus-fibre-fix-white-toast-bread
 5350108-EA-000,Venerdi,Venerdi Gluten Free Sourdough Garlic Bread,190g,7.99,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5350108_ea_000pns?name=gluten-free-sourdough-garlic-bread
+5350106-EA-000,Lincoln Bakery,Lincoln Bakery Mini Lemon Meringue Kit,250g,12.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5350106_ea_000pns?name=mini-lemon-meringue-kit
 5349787-EA-000,Cookie Time,Cookie Time Special Edition Banana Caramel Cookie,70g,3.29,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5349787_ea_000pns?name=special-edition-banana-caramel-cookie
 5349713-EA-000,Pams,Pams Fruit Christmas Pudding,700g,12.29,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5349713_ea_000pns?name=fruit-christmas-pudding
 5349545-EA-000,Meal Delight,Meal Delight Wholemeal Pita Bread,5pk,3.99,No,,Bakery,"Wraps, Pita & Flat Bread",https://www.paknsave.co.nz/shop/product/5349545_ea_000pns?name=wholemeal-pita-bread
@@ -2429,6 +2428,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5294958-EA-000,Tastee Pantry,Tastee Pantry Coconut Bun Bread,1pk,3.99,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5294958_ea_000pns?name=coconut-bun-bread
 5294957-EA-000,Tastee Pantry,Tastee Pantry Chocolate Polo Bun Bread,1pk,3.99,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5294957_ea_000pns?name=chocolate-polo-bun-bread
 5294956-EA-000,Tastee Pantry,Tastee Pantry Red Bean Bread,1pk,4.49,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5294956_ea_000pns?name=red-bean-bread
+5294955-EA-000,Tastee Pantry,Tastee Pantry Custard Bun,1pk,3.99,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5294955_ea_000pns?name=custard-bun
 5293557-EA-000,Freya's,Freya's Brioche Style Toast Bread,600g,4.29,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5293557_ea_000pns?name=brioche-style-toast-bread
 5287945-EA-000,Giannis,Giannis Sourdough Pita Breads,6pk,4.89,No,,Bakery,"Wraps, Pita & Flat Bread",https://www.paknsave.co.nz/shop/product/5287945_ea_000pns?name=sourdough-pita-breads
 5287941-EA-000,Giannis,Giannis Flat Breads,4pk,4.49,No,,Bakery,"Wraps, Pita & Flat Bread",https://www.paknsave.co.nz/shop/product/5287941_ea_000pns?name=flat-breads
@@ -2439,8 +2439,10 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5286875-EA-000,Everyday,Everyday Original Bagels,4pk,2.99,Yes,,Bakery,"Bagels, Crumpets & Pancakes",https://www.paknsave.co.nz/shop/product/5286875_ea_000pns?name=original-bagels
 5282555-EA-000,Gerry's Wraps,Gerry's Wraps Low Carb Bread,600g,10.29,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5282555_ea_000pns?name=low-carb-bread
 5279349-EA-000,Original Foods Baking Co,Original Foods Baking Co Cookie Caramel Slice,1pk,7.49,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5279349_ea_000pns?name=cookie-caramel-slice
+5277285-EA-000,,BLACK FOREST CAKE MEDIUM 1 EACH,1ea,7.99,No,,Bakery,In-Store Bakery,https://www.paknsave.co.nz/shop/product/5277285_ea_000pns?name=black-forest-cake-medium-1-each
 5262150-EA-000,Original Foods,Original Foods Chocolate Raspberry Drizzle Cake,1.3kg,39.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5262150_ea_000pns?name=chocolate-raspberry-drizzle-cake
 5229326-EA-000,Pams,Pams Round Wholemeal Pita,8pk,3.59,No,,Bakery,"Wraps, Pita & Flat Bread",https://www.paknsave.co.nz/shop/product/5229326_ea_000pns?name=round-wholemeal-pita
+5100091-EA-000,,Fresh Cream Raspberry Lamingtons,2pk,3.99,No,,Bakery,"Cakes, Muffins & Desserts",https://www.paknsave.co.nz/shop/product/5100091_ea_000pns?name=fresh-cream-raspberry-lamingtons
 5044395-EA-000,Tip Top,Tip Top Oatilicious Sandwich Bread,700g,4.09,No,,Bakery,Sliced & Packaged Bread,https://www.paknsave.co.nz/shop/product/5044395_ea_000pns?name=oatilicious-sandwich-bread
 5003963-EA-000,Pams,Pams Crinkle Cut Fries,1kg,2.59,No,,Frozen,Frozen Chips & Hash Browns,https://www.paknsave.co.nz/shop/product/5003963_ea_000pns?name=crinkle-cut-fries
 5040293-EA-000,Pams,Pams Shoe String Fries,1kg,2.59,No,,Frozen,Frozen Chips & Hash Browns,https://www.paknsave.co.nz/shop/product/5040293_ea_000pns?name=shoe-string-fries
@@ -2614,6 +2616,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5021178-EA-000,Sara Lee,Sara Lee Creamy Tiramisu,415g,9.49,No,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5021178_ea_000pns?name=creamy-tiramisu
 5085791-EA-000,McCain,McCain Cheese & Bacon Pizza Slices,600g,9.49,No,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5085791_ea_000pns?name=cheese-&-bacon-pizza-slices
 5091106-EA-000,Cartel Food Co,Cartel Food Co Chilli & Lime Shredded Chicken Burrito,200g,5.79,No,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5091106_ea_000pns?name=chilli-&-lime-shredded-chicken-burrito
+5091604-EA-000,Shana,Shana Whole Baby Okra,900g,6.49,No,,Frozen,Frozen Vegetables,https://www.paknsave.co.nz/shop/product/5091604_ea_000pns?name=whole-baby-okra
 5260393-EA-000,Birds Eye,Birds Eye Cauliflower Australian Veggie Rice,500g,5.19,No,,Frozen,Frozen Vegetables,https://www.paknsave.co.nz/shop/product/5260393_ea_000pns?name=cauliflower-australian-veggie-rice
 5033009-EA-000,Kingfisher Seafood,Kingfisher Seafood All Purpose Shrimps,300g,9.59,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5033009_ea_000pns?name=all-purpose-shrimps
 5017820-EA-000,Wattie's,Wattie's Baby Carrots & Whole Baby Beans,750g,5.19,No,,Frozen,Frozen Vegetables,https://www.paknsave.co.nz/shop/product/5017820_ea_000pns?name=baby-carrots-&-whole-baby-beans
@@ -2717,8 +2720,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5091854-EA-000,Sea Cuisine,Sea Cuisine Raw Prawn Cutlets 13/15,1kg,33.99,Yes,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5091854_ea_000pns?name=raw-prawn-cutlets-13/15
 5243497-EA-000,Heritage Delight,Heritage Delight Mini Pavlovas Vanilla,4pk,7.79,No,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5243497_ea_000pns?name=mini-pavlovas-vanilla
 5211987-EA-000,SB,SB Frozen Diced Onion,1kg,5.29,No,,Frozen,Frozen Vegetables,https://www.paknsave.co.nz/shop/product/5211987_ea_000pns?name=frozen-diced-onion
-5354341-EA-000,Nishin,Nishin Raw Prawn Meat,800g,21.49,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5354341_ea_000pns?name=raw-prawn-meat
-5353032-EA-000,Swolefoods,Swolefoods Braised Beef with Mash Ready Meal,450g,13.99,Yes,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5353032_ea_000pns?name=braised-beef-with-mash-ready-meal
+5354341-EA-000,Nishin,Nishin Raw Prawn Meat,800g,15.99,Yes,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5354341_ea_000pns?name=raw-prawn-meat
 5352845-EA-000,Allergywise,Allergywise Gluten Free White Loaf Bread,670g,13.69,No,,Frozen,Frozen Pastry & Bread,https://www.paknsave.co.nz/shop/product/5352845_ea_000pns?name=gluten-free-white-loaf-bread
 5352830-EA-000,Tegel,Tegel Take Outs Louisiana Style Gluten Free Chicken Burgers,600g,13.99,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5352830_ea_000pns?name=take-outs-louisiana-style-gluten-free-chicken-burgers
 5352829-EA-000,Tegel,Tegel Take Outs Louisiana Style Gluten Free Chicken Tenders,500g,14.59,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5352829_ea_000pns?name=take-outs-louisiana-style-gluten-free-chicken-tenders
@@ -2729,7 +2731,8 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5352667-EA-000,Birds Eye,Birds Eye Golden Crunch Chips,900g,4.29,Yes,,Frozen,Frozen Chips & Hash Browns,https://www.paknsave.co.nz/shop/product/5352667_ea_000pns?name=golden-crunch-chips
 5352303-EA-000,Allergywise,Allergywise Gluten Free Brown Loaf,670g,13.19,No,,Frozen,Frozen Pastry & Bread,https://www.paknsave.co.nz/shop/product/5352303_ea_000pns?name=gluten-free-brown-loaf
 5352186-EA-000,Wattie's,Wattie's Spaghetti Bolognese,400g,5.0,Yes,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5352186_ea_000pns?name=spaghetti-bolognese
-5352084-EA-000,Fisherking,Fisherking Crumbed Prawn Cutlets,250g,4.5,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5352084_ea_000pns?name=crumbed-prawn-cutlets
+5352084-EA-000,Fisherking,Fisherking Crumbed Prawn Cutlets,250g,5.99,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5352084_ea_000pns?name=crumbed-prawn-cutlets
+5351763-EA-000,Calippo,Calippo Frosty Tropical Sorbet,200ml,3.0,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5351763_ea_000pns?name=frosty-tropical-sorbet
 5351172-EA-000,Cadbury,Cadbury Dairy Milk Picnic Frozen Dessert,80ml,4.9,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5351172_ea_000pns?name=dairy-milk-picnic-frozen-dessert
 5350983-EA-000,Ingham's,Ingham's Crunchy Fixx Chicken Wing Dings,750g,13.99,Yes,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5350983_ea_000pns?name=crunchy-fixx-chicken-wing-dings
 5350906-EA-000,Lotus,Lotus Biscoff Sandwich Frozen Dessert,80ml,4.9,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5350906_ea_000pns?name=biscoff-sandwich-frozen-dessert
@@ -2747,8 +2750,8 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5350085-EA-000,On The Menu,On The Menu Pub Faves Chicken Kiev,320g,5.49,Yes,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5350085_ea_000pns?name=pub-faves-chicken-kiev
 5349596-EA-000,Calbee,Calbee Hooleys Twists Sweet & Spicy Barbecue Flavoured Corn Snacks,120g,2.99,Yes,,Frozen,Frozen Chips & Hash Browns,https://www.paknsave.co.nz/shop/product/5349596_ea_000pns?name=hooleys-twists-sweet-&-spicy-barbecue-flavoured-corn-snacks
 5349567-EA-000,Magnum,Magnum Pistachio Ice Cream,100ml,4.9,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5349567_ea_000pns?name=pistachio-ice-cream
-5347983-EA-000,Fisherking,Fisherking Malaysian Satay Marinated Fish Skewers,250g,6.29,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5347983_ea_000pns?name=malaysian-satay-marinated-fish-skewers
-5347982-EA-000,Fisherking,Fisherking Korean BBQ Marinated Fish Skewers,250g,6.29,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5347982_ea_000pns?name=korean-bbq-marinated-fish-skewers
+5347983-EA-000,Fisherking,Fisherking Malaysian Satay Marinated Fish Skewers,250g,5.0,Yes,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5347983_ea_000pns?name=malaysian-satay-marinated-fish-skewers
+5347982-EA-000,Fisherking,Fisherking Korean BBQ Marinated Fish Skewers,250g,5.0,Yes,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5347982_ea_000pns?name=korean-bbq-marinated-fish-skewers
 5346543-EA-000,Shore Mariner,Shore Mariner Mussel Fritters,2 x 120g,6.49,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5346543_ea_000pns?name=mussel-fritters
 5346519-EA-000,Solander,Solander Yellowfin Tuna Steaks Skinless Boneless,140g,5.99,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5346519_ea_000pns?name=yellowfin-tuna-steaks-skinless-boneless
 5346518-EA-000,FUTABA,FUTABA Mini Soft Matcha,450ml,11.09,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5346518_ea_000pns?name=mini-soft-matcha
@@ -2808,6 +2811,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5335953-EA-000,Lotte,Lotte Slushy Lemonade Coolish Frozen Dessert,4 x 140ml,8.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5335953_ea_000pns?name=slushy-lemonade-coolish-frozen-dessert
 5335952-EA-000,Lotte,Lotte Chocolate Coolish Frozen Dessert,4 x 140ml,8.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5335952_ea_000pns?name=chocolate-coolish-frozen-dessert
 5335814-EA-000,Auntie Dai's,Auntie Dai's Prawn Siu Mai,480g,10.89,No,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5335814_ea_000pns?name=prawn-siu-mai
+5335643-EA-000,Ingham's,Ingham's Tempura Dino Chicken Nuggets,900g,12.29,Yes,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5335643_ea_000pns?name=tempura-dino-chicken-nuggets
 5335333-EA-000,Kwongson,Kwongson Top Fresh Gyoza Chicken Dumplings,10 x 25g,2.49,Yes,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5335333_ea_000pns?name=top-fresh-gyoza-chicken-dumplings
 5335332-EA-000,Kwongson,Kwongson Top Fresh Gyoza Pork Dumplings,10 x 25g,2.49,Yes,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5335332_ea_000pns?name=top-fresh-gyoza-pork-dumplings
 5335331-EA-000,Kwongson,Kwongson Top Fresh Gyoza Veggie Dumplings,10 x 25g,2.49,Yes,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5335331_ea_000pns?name=top-fresh-gyoza-veggie-dumplings
@@ -2851,7 +2855,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5327256-EA-000,Rocketspeed,Rocketspeed Pepperoni Sourdough Jumbo Pizza,660g,14.99,No,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5327256_ea_000pns?name=pepperoni-sourdough-jumbo-pizza
 5327039-EA-000,Four'N Twenty,Four'N Twenty Beef & Cheese Pie,175g,2.0,Yes,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5327039_ea_000pns?name=beef-&-cheese-pie
 5326977-EA-000,Birds Eye SteamFresh,Birds Eye SteamFresh Carrot Cauliflower & Broccoli,750g,7.59,No,,Frozen,Frozen Vegetables,https://www.paknsave.co.nz/shop/product/5326977_ea_000pns?name=carrot-cauliflower-&-broccoli
-5326736-EA-000,On The Menu,On The Menu Pub Faves Slow Cooked Lamb,320g,5.49,Yes,,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5326736_ea_000pns?name=pub-faves-slow-cooked-lamb
 5326509-EA-000,YesChef,YesChef Big Mozarella Frozen Corndog,5 x 80g,8.99,Yes,Multibuy deal,Frozen,Frozen Pizza & Ready Meals,https://www.paknsave.co.nz/shop/product/5326509_ea_000pns?name=big-mozarella-frozen-corndog
 5326394-EA-000,Shaomei,Shaomei Boba Matcha Latte Ice Bar,300g,10.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5326394_ea_000pns?name=boba-matcha-latte-ice-bar
 5325945-EA-000,Aunt Betty's,Aunt Betty's Christmas Salted Caramel Pudding,500g,11.69,No,,Frozen,Frozen Pastry & Bread,https://www.paknsave.co.nz/shop/product/5325945_ea_000pns?name=christmas-salted-caramel-pudding
@@ -2930,6 +2933,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5312678-EA-000,Four‘N Twenty,Four‘N Twenty Chunky Angus Slow-Cooked Beef & Pepper Pie,175g,2.0,Yes,,Frozen,"Frozen Dumplings, Pies & Snacks",https://www.paknsave.co.nz/shop/product/5312678_ea_000pns?name=chunky-angus-slow-cooked-beef-&-pepper-pie
 5310918-EA-000,The Berry Fix,The Berry Fix Mango,1.5kg,14.79,No,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310918_ea_000pns?name=mango
 5310072-EA-000,The Berry Fix,The Berry Fix Snap Frozen Mixed Berries,1.5kg,15.49,No,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310072_ea_000pns?name=snap-frozen-mixed-berries
+5310071-EA-000,The Berry Fix,The Berry Fix Snap Frozen Blueberries,1.5kg,16.79,No,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310071_ea_000pns?name=snap-frozen-blueberries
 5310070-EA-000,Goodness Kitchen,Goodness Kitchen Certified Organic Mango,400g,7.49,Yes,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310070_ea_000pns?name=certified-organic-mango
 5310069-EA-000,Goodness Kitchen,Goodness Kitchen Certified Organic Blueberries,400g,7.49,Yes,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310069_ea_000pns?name=certified-organic-blueberries
 5310067-EA-000,Goodness Kitchen,Goodness Kitchen Certified Organic Mixed Berries,400g,7.49,Yes,,Frozen,Frozen Fruit & Desserts,https://www.paknsave.co.nz/shop/product/5310067_ea_000pns?name=certified-organic-mixed-berries
@@ -2954,13 +2958,13 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5301782-EA-000,Cottage Lane,Cottage Lane Spinach Wrap,12pk,8.49,No,,Frozen,Frozen Pastry & Bread,https://www.paknsave.co.nz/shop/product/5301782_ea_000pns?name=spinach-wrap
 5299078-EA-000,Pams,Pams Crumbed Fish Burgers,480g,5.99,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5299078_ea_000pns?name=crumbed-fish-burgers
 5299076-EA-000,Pams,Pams Lemon Pepper Crumb Fish Fillets,480g,6.49,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5299076_ea_000pns?name=lemon-pepper-crumb-fish-fillets
-5299075-EA-000,Pams,Pams Crispy Batter Fish Fillets,480g,6.49,No,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5299075_ea_000pns?name=crispy-batter-fish-fillets
 5298231-EA-000,NOM,NOM Mad For Mango Mochi Sorbet Bites,156g,7.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5298231_ea_000pns?name=mad-for-mango-mochi-sorbet-bites
 5297346-EA-000,Handmade Kulfi,Handmade Kulfi Mango Indian Ice Cream,75g,3.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5297346_ea_000pns?name=mango-indian-ice-cream
 5297342-EA-000,Handmade Kulfi,Handmade Kulfi Pistachio Indian Ice Cream,75g,3.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5297342_ea_000pns?name=pistachio-indian-ice-cream
 5297123-EA-000,Sealord,Sealord Hoki Japanese Style Tempura Batter Wild Caught Fillets,280g,6.99,Yes,,Frozen,Frozen Fish & Seafood,https://www.paknsave.co.nz/shop/product/5297123_ea_000pns?name=hoki-japanese-style-tempura-batter-wild-caught-fillets
 5296501-EA-000,Birds Eye,Birds Eye Golden Crunch Potato Gems,900g,5.99,No,,Frozen,Frozen Chips & Hash Browns,https://www.paknsave.co.nz/shop/product/5296501_ea_000pns?name=golden-crunch-potato-gems
-5295677-EA-000,Leader,Leader BBQ Burger Patties,50pk,28.99,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5295677_ea_000pns?name=bbq-burger-patties
+5295690-EA-000,Leader,Leader Pork & Apple Sauce Schnitzels,8pk,12.49,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5295690_ea_000pns?name=pork-&-apple-sauce-schnitzels
+5295677-EA-000,Leader,Leader BBQ Burger Patties,50pk,33.99,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5295677_ea_000pns?name=bbq-burger-patties
 5295676-EA-000,Leader,Leader BBQ Burger Patties,20pk,12.49,No,,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5295676_ea_000pns?name=bbq-burger-patties
 5295675-EA-000,Leader,Leader BBQ Burger Patties,10 x 50g,7.99,Yes,3 for $21.00,Frozen,Frozen Chicken & Meat,https://www.paknsave.co.nz/shop/product/5295675_ea_000pns?name=bbq-burger-patties
 5295460-EA-000,NOM,NOM Cheeky Chocolate Mochi Bites,156g,7.49,No,,Frozen,Ice Cream & Sorbet,https://www.paknsave.co.nz/shop/product/5295460_ea_000pns?name=cheeky-chocolate-mochi-bites
@@ -3626,7 +3630,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5011524-EA-000,Cookie Time,Cookie Time The Original Chocolate Chunk Rookie Cookies,7pk,5.79,Yes,,Pantry,Biscuits & Crackers,https://www.paknsave.co.nz/shop/product/5011524_ea_000pns?name=the-original-chocolate-chunk-rookie-cookies
 5003846-EA-000,Pams,Pams Sliced Almonds,70g,2.39,No,,Pantry,Baking Supplies & Sugar,https://www.paknsave.co.nz/shop/product/5003846_ea_000pns?name=sliced-almonds
 5011855-EA-000,Harraways,Harraways Rolled Oats,1.5kg,7.09,No,,Pantry,Breakfast Cereals,https://www.paknsave.co.nz/shop/product/5011855_ea_000pns?name=rolled-oats
-5045264-EA-000,Tiantan,Tiantan Vermicelli,250g,1.79,No,,Pantry,"Pasta, Rice & Noodles",https://www.paknsave.co.nz/shop/product/5045264_ea_000pns?name=vermicelli
 5210398-EA-000,Pams,Pams Pears Quarters In Juice,410g,1.89,No,,Pantry,Canned Foods & Packets,https://www.paknsave.co.nz/shop/product/5210398_ea_000pns?name=pears-quarters-in-juice
 5003412-EA-000,Werther's,Werther's Original Cream Candies,140g,2.99,Yes,2 for $5.00,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5003412_ea_000pns?name=original-cream-candies
 5031884-EA-000,Huntley & Palmers,Huntley & Palmers Original Sesameal Crackers,200g,3.89,No,,Pantry,Biscuits & Crackers,https://www.paknsave.co.nz/shop/product/5031884_ea_000pns?name=original-sesameal-crackers
@@ -3947,12 +3950,14 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5007314-EA-000,Kellogg's,Kellogg's Froot Loops Breakfast Cereal,285g,5.99,Yes,,Pantry,Breakfast Cereals,https://www.paknsave.co.nz/shop/product/5007314_ea_000pns?name=froot-loops-breakfast-cereal
 5023474-EA-000,Pieter's,Pieter's Spicy Paprika Biersticks,150g,4.69,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5023474_ea_000pns?name=spicy-paprika-biersticks
 5089274-EA-000,Pams,Pams Garlic Aioli,450ml,5.49,No,,Pantry,"Table Sauces, Dressings & Condiments",https://www.paknsave.co.nz/shop/product/5089274_ea_000pns?name=garlic-aioli
+5023874-EA-000,Ottogi,Ottogi Gold Mayonnaise,500g,5.69,No,,Pantry,"Table Sauces, Dressings & Condiments",https://www.paknsave.co.nz/shop/product/5023874_ea_000pns?name=gold-mayonnaise
+5231507-EA-000,Ceres Organics,Ceres Organics Original Organic Seaweed Snack Pack,8 x 2g,6.59,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5231507_ea_000pns?name=original-organic-seaweed-snack-pack
 5005354-EA-000,Kiwi Blue,Kiwi Blue Still Spring Water,1.5l,0.89,Yes,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5005354_ea_000pns?name=still-spring-water
 5007226-EA-000,Pure NZ,Pure NZ Spring Water,1.5l,1.09,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5007226_ea_000pns?name=spring-water
 5001903-EA-000,Coca-Cola,Coca-Cola Soft Drink,2.25l,4.69,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5001903_ea_000pns?name=soft-drink
 5007494-EA-000,V,V Blue Guarana Energy Drink,500ml,2.79,Yes,,Hot & Cold Drinks,Sports & Energy Drinks,https://www.paknsave.co.nz/shop/product/5007494_ea_000pns?name=blue-guarana-energy-drink
 5012874-EA-000,Special Blend,Special Blend Granulated Instant Coffee,90g,3.39,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5012874_ea_000pns?name=granulated-instant-coffee
-5245348-EA-000,Hydr8,Hydr8 Spring Water,24pk,10.99,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5245348_ea_000pns?name=spring-water
+5245348-EA-000,Hydr8,Hydr8 Spring Water,24pk,10.99,Yes,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5245348_ea_000pns?name=spring-water
 5003623-EA-000,Sparkling Duet,Sparkling Duet Orange & Lemon Soft Drink,1.5l,2.09,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5003623_ea_000pns?name=orange-&-lemon-soft-drink
 5010068-EA-000,Special Blend,Special Blend Instant Coffee,90g,3.39,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5010068_ea_000pns?name=instant-coffee
 5005255-EA-000,Red Bull,Red Bull Energy Drink,473ml,4.19,No,,Hot & Cold Drinks,Sports & Energy Drinks,https://www.paknsave.co.nz/shop/product/5005255_ea_000pns?name=energy-drink
@@ -4112,6 +4117,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5081157-EA-000,The Homegrown Juice Company,The Homegrown Juice Company 100% NZ Orange Juice,200ml,1.99,No,,Hot & Cold Drinks,Juice & Smoothies,https://www.paknsave.co.nz/shop/product/5081157_ea_000pns?name=100%-nz-orange-juice
 5255988-EA-000,Nescafe,Nescafe Cappuccino Decaf Coffee Sachets,10 x 12.5g,6.89,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5255988_ea_000pns?name=cappuccino-decaf-coffee-sachets
 5040600-EA-000,The Homegrown Juice Company,The Homegrown Juice Company Berry Anti-Ox Fruit Smoothie,1l,4.69,Yes,,Hot & Cold Drinks,Juice & Smoothies,https://www.paknsave.co.nz/shop/product/5040600_ea_000pns?name=berry-anti-ox-fruit-smoothie
+5023727-EA-000,Kiwi Blue,Kiwi Blue Lime Lightly Sparkling Spring Water,1.25l,1.49,Yes,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5023727_ea_000pns?name=lime-lightly-sparkling-spring-water
 5002526-EA-000,Choysa,Choysa Classic Tea Bags Square,30 x 2.2g,2.39,No,,Hot & Cold Drinks,Tea,https://www.paknsave.co.nz/shop/product/5002526_ea_000pns?name=classic-tea-bags-square
 5209305-EA-000,Grove,Grove Cold Pasteurised Spirulina Smoothie,800ml,4.69,No,,Hot & Cold Drinks,Juice & Smoothies,https://www.paknsave.co.nz/shop/product/5209305_ea_000pns?name=cold-pasteurised-spirulina-smoothie
 5003077-EA-000,Dilmah,Dilmah Premium Loose Leaf Tea,250g,7.89,No,,Hot & Cold Drinks,Tea,https://www.paknsave.co.nz/shop/product/5003077_ea_000pns?name=premium-loose-leaf-tea
@@ -4237,7 +4243,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5037357-EA-000,L'affare,L'affare Gusto Fair Trade Wholebeans Coffee,500g,20.69,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5037357_ea_000pns?name=gusto-fair-trade-wholebeans-coffee
 5005160-EA-000,Red Seal,Red Seal Chamomile Tea Bags,25pk,3.49,No,,Hot & Cold Drinks,Tea,https://www.paknsave.co.nz/shop/product/5005160_ea_000pns?name=chamomile-tea-bags
 5015140-EA-000,Red Seal,Red Seal Red Bush Rooibos Tea Bags,50pk,5.79,No,,Hot & Cold Drinks,Tea,https://www.paknsave.co.nz/shop/product/5015140_ea_000pns?name=red-bush-rooibos-tea-bags
-5026280-EA-000,Healtheries,Healtheries Vanilla Chai Tea Bags,20pk,3.19,No,,Hot & Cold Drinks,Tea,https://www.paknsave.co.nz/shop/product/5026280_ea_000pns?name=vanilla-chai-tea-bags
 5227528-EA-000,Remedy,Remedy Ginger Lemon Organic Kombucha,750ml,4.49,Yes,Multibuy deal,Hot & Cold Drinks,Kombucha & Functional Drinks,https://www.paknsave.co.nz/shop/product/5227528_ea_000pns?name=ginger-lemon-organic-kombucha
 5018404-EA-000,Barker's,Barker's Lemon Honey & Ginger Premium Fruit Syrup,710ml,8.99,No,,Hot & Cold Drinks,"Syrups, Cordials & Powdered Drinks",https://www.paknsave.co.nz/shop/product/5018404_ea_000pns?name=lemon-honey-&-ginger-premium-fruit-syrup
 5238028-EA-000,Karajoz,Karajoz Barista Coffee Beans,750g,28.69,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5238028_ea_000pns?name=barista-coffee-beans
@@ -4256,6 +4261,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5282336-EA-000,The Homegrown Juice Company,The Homegrown Juice Company Probio Mega Shot Mango Raw Fruit Juice,195ml,2.59,No,,Hot & Cold Drinks,Kombucha & Functional Drinks,https://www.paknsave.co.nz/shop/product/5282336_ea_000pns?name=probio-mega-shot-mango-raw-fruit-juice
 5013764-EA-000,Barker's,Barker's Lemon & Barley Fruit Syrup,710ml,6.99,No,,Hot & Cold Drinks,"Syrups, Cordials & Powdered Drinks",https://www.paknsave.co.nz/shop/product/5013764_ea_000pns?name=lemon-&-barley-fruit-syrup
 5006784-EA-000,Moccona,Moccona Classic Medium Roast Instant Coffee Jar,200g,21.79,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5006784_ea_000pns?name=classic-medium-roast-instant-coffee-jar
+5021326-EA-000,L&P,L&P Soft Drink Cans,6 x 250ml,5.49,Yes,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5021326_ea_000pns?name=soft-drink-cans
 5010191-EA-000,Nestle,Nestle Nesquik Strawberry Instant Drink,250g,4.49,No,,Hot & Cold Drinks,Hot Chocolate & Milk Drinks,https://www.paknsave.co.nz/shop/product/5010191_ea_000pns?name=nesquik-strawberry-instant-drink
 5010151-EA-000,Thriftee,Thriftee Low Calorie Raspberry Flavoured Drink Concentrate,540ml,5.49,No,,Hot & Cold Drinks,"Syrups, Cordials & Powdered Drinks",https://www.paknsave.co.nz/shop/product/5010151_ea_000pns?name=low-calorie-raspberry-flavoured-drink-concentrate
 5024312-EA-000,Havana,Havana Five Star Plunger Coffee,200g,7.79,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5024312_ea_000pns?name=five-star-plunger-coffee
@@ -4295,6 +4301,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5024304-EA-000,Havana,Havana X Blend Coffee Beans,200g,7.79,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5024304_ea_000pns?name=x-blend-coffee-beans
 5273280-EA-000,Remedy,Remedy Mango Passion Organic Kombucha,750ml,4.49,Yes,Multibuy deal,Hot & Cold Drinks,Kombucha & Functional Drinks,https://www.paknsave.co.nz/shop/product/5273280_ea_000pns?name=mango-passion-organic-kombucha
 5024336-EA-000,Quarterpast,Quarterpast Caramel Syrup For Coffee,250ml,5.39,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5024336_ea_000pns?name=caramel-syrup-for-coffee
+5218061-EA-000,L&P,L&P Soft Drink Cans,8 x 330ml,12.49,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5218061_ea_000pns?name=soft-drink-cans
 5014273-EA-000,Avalanche,Avalanche Melt Strength 4 Espresso Grind Coffee,200g,5.0,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5014273_ea_000pns?name=melt-strength-4-espresso-grind-coffee
 5256281-EA-000,Coffee Supreme,Coffee Supreme Supreme Plunger Grind Coffee,200g,11.99,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5256281_ea_000pns?name=supreme-plunger-grind-coffee
 5235444-EA-000,L'OR,L'OR Lungo Profondo Intensity 8 Coffee Capsules,20 x 5.2g,16.99,Yes,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5235444_ea_000pns?name=lungo-profondo-intensity-8-coffee-capsules
@@ -4536,6 +4543,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5348805-EA-000,Prebio Tick,Prebio Tick Strawberry Flavour Prebiotic Dairy Drink,6 x 80ml,3.49,No,,Hot & Cold Drinks,Kombucha & Functional Drinks,https://www.paknsave.co.nz/shop/product/5348805_ea_000pns?name=strawberry-flavour-prebiotic-dairy-drink
 5348700-EA-000,Stoke,Stoke Indian Tonic Water,6 x 330ml,7.69,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5348700_ea_000pns?name=indian-tonic-water
 5348699-EA-000,Stoke,Stoke Classic Lemonade Soft Drink,6 x 330ml,7.69,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5348699_ea_000pns?name=classic-lemonade-soft-drink
+5348698-EA-000,Stoke,Stoke Classic Lemon Lime & Bitters Soft Drink,6 x 330ml,7.69,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5348698_ea_000pns?name=classic-lemon-lime-&-bitters-soft-drink
 5348697-EA-000,Stoke,Stoke Classic Ginger Beer Soft Drink,6 x 330ml,7.69,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5348697_ea_000pns?name=classic-ginger-beer-soft-drink
 5348693-EA-000,Wakachangi,Wakachangi Quite Nice Fizz Cola Soft Drink,12 x 330ml,12.99,No,,Hot & Cold Drinks,Soft Drinks & Mixers,https://www.paknsave.co.nz/shop/product/5348693_ea_000pns?name=quite-nice-fizz-cola-soft-drink
 5348661-EA-000,Avalanche,Avalanche Cafe Style Cappuccino Strong Coffee Sticks,10 x 16g,5.69,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5348661_ea_000pns?name=cafe-style-cappuccino-strong-coffee-sticks
@@ -4586,7 +4594,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5342994-EA-000,Retro,Retro Grape Bubblegum Cordial,750ml,9.99,No,,Hot & Cold Drinks,"Syrups, Cordials & Powdered Drinks",https://www.paknsave.co.nz/shop/product/5342994_ea_000pns?name=grape-bubblegum-cordial
 5342993-EA-000,Retro,Retro Sour Feijoa Cordial,750ml,9.99,No,,Hot & Cold Drinks,"Syrups, Cordials & Powdered Drinks",https://www.paknsave.co.nz/shop/product/5342993_ea_000pns?name=sour-feijoa-cordial
 5342864-EA-000,Moccona,Moccona Classic 5 Medium Roast Instant Coffee Refill,300g,29.89,No,,Hot & Cold Drinks,Coffee,https://www.paknsave.co.nz/shop/product/5342864_ea_000pns?name=classic-5-medium-roast-instant-coffee-refill
-5341595-EA-000,Pams,Pams Blood Orange Flavoured Sparkling Water,6 x 330ml,7.29,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5341595_ea_000pns?name=blood-orange-flavoured-sparkling-water
 5341594-EA-000,Pams,Pams Strawberry Watermelon Flavoured Sparkling Water,6 x 330ml,7.29,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5341594_ea_000pns?name=strawberry-watermelon-flavoured-sparkling-water
 5341593-EA-000,Pams,Pams Mango Passion Flavoured Sparkling Water,6 x 330ml,7.29,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5341593_ea_000pns?name=mango-passion-flavoured-sparkling-water
 5341592-EA-000,Pams,Pams Lemon Lime Flavoured Sparkling Water,6 x 330ml,7.29,No,,Hot & Cold Drinks,Water,https://www.paknsave.co.nz/shop/product/5341592_ea_000pns?name=lemon-lime-flavoured-sparkling-water
@@ -5078,7 +5085,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5021153-EA-000,McGuigan,McGuigan Black Label Cabernet Sauvignon,750ml,12.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5021153_ea_000pns?name=black-label-cabernet-sauvignon
 5007652-EA-000,Fickle Mistress,Fickle Mistress Central Otago Pinot Noir,750ml,24.99,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5007652_ea_000pns?name=central-otago-pinot-noir
 5045276-EA-000,Wairau River,Wairau River Pinot Gris,750ml,12.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5045276_ea_000pns?name=pinot-gris
-5000776-EA-000,Esk Valley,Esk Valley Merlot Cabernet Sauvignon Malbec,750ml,12.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5000776_ea_000pns?name=merlot-cabernet-sauvignon-malbec
 5000407-EA-000,Veuve Clicquot,Veuve Clicquot Champagne Brut,750ml,86.99,No,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5000407_ea_000pns?name=champagne-brut
 5008770-EA-000,Penfolds,Penfolds Koonunga Hill Shiraz Cabernet,750ml,15.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5008770_ea_000pns?name=koonunga-hill-shiraz-cabernet
 5000752-EA-000,Villa Maria,Villa Maria Cellar Selection Pinot Gris,750ml,18.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5000752_ea_000pns?name=cellar-selection-pinot-gris
@@ -5093,10 +5099,10 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5091455-EA-000,Yalumba,Yalumba The Y Series Tempranillo,750ml,10.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5091455_ea_000pns?name=the-y-series-tempranillo
 5037731-EA-000,Wither Hills,Wither Hills Early Light Pinot Gris,750ml,10.99,Yes,,"Beer, Wine & Cider",Lower Alcohol Drinks,https://www.paknsave.co.nz/shop/product/5037731_ea_000pns?name=early-light-pinot-gris
 5037730-EA-000,Wither Hills,Wither Hills Early Light Sauvignon Blanc,750ml,10.99,Yes,,"Beer, Wine & Cider",Lower Alcohol Drinks,https://www.paknsave.co.nz/shop/product/5037730_ea_000pns?name=early-light-sauvignon-blanc
-5111107-EA-000,Black Cottage,Black Cottage Pinot Noir,750ml,18.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5111107_ea_000pns?name=pinot-noir
 5000555-EA-000,McGuigan,McGuigan Black Label Cabernet Merlot,750ml,12.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5000555_ea_000pns?name=black-label-cabernet-merlot
 5014808-EA-000,Arrogant Frog,Arrogant Frog Croak Rotie Shiraz,750ml,17.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5014808_ea_000pns?name=croak-rotie-shiraz
 5000074-EA-000,Penfolds,Penfolds Rawsons Retreat Cabernet Sauvignon,750ml,12.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5000074_ea_000pns?name=rawsons-retreat-cabernet-sauvignon
+5000780-EA-000,Kingfisher Beer,Kingfisher Beer Premium Lager Beer Bottles,12 x 330ml,28.19,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5000780_ea_000pns?name=premium-lager-beer-bottles
 5005406-EA-000,Arrogant Frog,Arrogant Frog Ribet Red Cabernet Merlot,750ml,17.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5005406_ea_000pns?name=ribet-red-cabernet-merlot
 5004664-EA-000,Yealands,Yealands Pinot Gris,750ml,10.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5004664_ea_000pns?name=pinot-gris
 5008449-EA-000,Steinlager,Steinlager Pure Lager Beer Bottles,24 x 330ml,49.99,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5008449_ea_000pns?name=pure-lager-beer-bottles
@@ -5179,7 +5185,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5200405-EA-000,Grant Burge,Grant Burge Fifth Generation Barossa Cabernet Merlot,750ml,14.49,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5200405_ea_000pns?name=fifth-generation-barossa-cabernet-merlot
 5045480-EA-000,Church Road,Church Road Grand Reserve Cabernet Sauvignon Merlot,750ml,28.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5045480_ea_000pns?name=grand-reserve-cabernet-sauvignon-merlot
 5004480-EA-000,Mount Riley,Mount Riley Pinot Gris,750ml,11.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5004480_ea_000pns?name=pinot-gris
-5000813-EA-000,Oyster Bay,Oyster Bay Pinot Noir,750ml,17.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5000813_ea_000pns?name=pinot-noir
 5204797-EA-000,Edenvale,Edenvale Alcohol Removed Sauvignon Blanc,750ml,11.49,Yes,,"Beer, Wine & Cider",Alcohol Free Drinks,https://www.paknsave.co.nz/shop/product/5204797_ea_000pns?name=alcohol-removed-sauvignon-blanc
 5222244-EA-000,Taylors Wines,Taylors Wines Promised Land Pinot Noir,750ml,11.49,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5222244_ea_000pns?name=promised-land-pinot-noir
 5000762-EA-000,Yellow Tail,Yellow Tail Merlot,750ml,10.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5000762_ea_000pns?name=merlot
@@ -5301,7 +5306,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5265419-EA-000,O:TU,O:TU Limited Release Sauvignon Blanc,750ml,21.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5265419_ea_000pns?name=limited-release-sauvignon-blanc
 5008186-EA-000,Sapporo,Sapporo Premium Beer Bottles,6 x 355ml,17.29,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5008186_ea_000pns?name=premium-beer-bottles
 5007596-EA-000,Mission Estate Winery,Mission Estate Winery Fete Brut Cuvee,750ml,16.99,Yes,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5007596_ea_000pns?name=fete-brut-cuvee
-5004048-EA-000,MT DIFFICULTY,MT DIFFICULTY Roaring Meg Sauvignon Blanc,750ml,17.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5004048_ea_000pns?name=roaring-meg-sauvignon-blanc
 5020171-EA-000,Mount Brown Estates,Mount Brown Estates Riesling,750ml,13.99,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5020171_ea_000pns?name=riesling
 5102890-EA-000,Graham Norton's Own,Graham Norton's Own Shiraz,750ml,15.79,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5102890_ea_000pns?name=shiraz
 5007833-EA-000,Ara,Ara Single Estate Pinot Gris 2025,750ml,18.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5007833_ea_000pns?name=single-estate-pinot-gris-2025
@@ -5359,7 +5363,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5285542-EA-000,Behemoth Brewing Company,Behemoth Brewing Company Something Hazy IPA,6 x 330ml,24.99,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5285542_ea_000pns?name=something-hazy-ipa
 5000502-EA-000,Piper Heidsieck,Piper Heidsieck Brut Non Vintage,750ml,73.99,Yes,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5000502_ea_000pns?name=brut-non-vintage
 5106766-EA-000,Piccini,Piccini Chianti,750ml,18.99,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5106766_ea_000pns?name=chianti
-5262021-EA-000,Lindauer,Lindauer Brut Alcohol Removed Sparkling,750ml,18.99,No,,"Beer, Wine & Cider",Alcohol Free Drinks,https://www.paknsave.co.nz/shop/product/5262021_ea_000pns?name=brut-alcohol-removed-sparkling
+5262021-EA-000,Lindauer,Lindauer Zero Brut,750ml,18.99,No,,"Beer, Wine & Cider",Alcohol Free Drinks,https://www.paknsave.co.nz/shop/product/5262021_ea_000pns?name=zero-brut
 5257591-EA-000,Little Giant,Little Giant Coonawarra Cabernet,750ml,23.89,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5257591_ea_000pns?name=coonawarra-cabernet
 5101659-EA-000,The Crater Rim,The Crater Rim From The Ashes Riesling,750ml,16.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5101659_ea_000pns?name=from-the-ashes-riesling
 5036623-EA-000,Craggy Range,Craggy Range Kidnappers Chardonnay,750ml,25.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5036623_ea_000pns?name=kidnappers-chardonnay
@@ -5412,7 +5416,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5102108-EA-000,Lion,Lion Lager Brewing Kit,1.7kg,14.49,Yes,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5102108_ea_000pns?name=lager-brewing-kit
 5038151-EA-000,Garage Project,Garage Project Garagista IPA,330ml,4.29,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5038151_ea_000pns?name=garagista-ipa
 5270488-EA-000,Little Giant,Little Giant Pinot Noir,750ml,23.89,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5270488_ea_000pns?name=pinot-noir
-5035152-EA-000,Elephant Hill,Elephant Hill Chardonnay,750ml,28.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5035152_ea_000pns?name=chardonnay
 5005370-EA-000,The Ned,The Ned Pinot Noir,750ml,20.99,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5005370_ea_000pns?name=pinot-noir
 5260148-EA-000,Tempus Two,Tempus Two Merlot,750ml,16.99,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5260148_ea_000pns?name=merlot
 5279273-EA-000,Garage Project,Garage Project Cucumber Dill Pickle Sour,330ml,4.49,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5279273_ea_000pns?name=cucumber-dill-pickle-sour
@@ -5459,7 +5462,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5103395-EA-000,Soho,Soho Stella Sauvignon Blanc,750ml,26.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5103395_ea_000pns?name=stella-sauvignon-blanc
 5000400-EA-000,Te Mata Estate,Te Mata Estate Sauvignon Blanc,750ml,21.79,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5000400_ea_000pns?name=sauvignon-blanc
 5225823-EA-000,Penfolds,Penfolds Bin 51 Eden Valley Riesling,750ml,44.49,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5225823_ea_000pns?name=bin-51-eden-valley-riesling
-5275491-EA-000,Church Road,Church Road Single Vineyard Merlot,750ml,95.89,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5275491_ea_000pns?name=single-vineyard-merlot
 5259561-EA-000,Te Mata Estate,Te Mata Estate Alma Pinot Noir,750ml,68.99,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5259561_ea_000pns?name=alma-pinot-noir
 5207167-EA-000,Awatere River,Awatere River Chardonnay,750ml,25.99,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5207167_ea_000pns?name=chardonnay
 5355001-EA-000,Urbanaut,Urbanaut First Press 20 Dragonfruit & Lime Hazy IPA,440ml,9.99,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5355001_ea_000pns?name=first-press-20-dragonfruit-&-lime-hazy-ipa
@@ -5538,7 +5540,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5340701-EA-000,Poco Vino,Poco Vino Shiraz,187ml,7.49,No,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5340701_ea_000pns?name=shiraz
 5340699-EA-000,Poco Vino,Poco Vino Chardonnay,187ml,7.49,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5340699_ea_000pns?name=chardonnay
 5340698-EA-000,Poco Vino,Poco Vino Pinot Grigio,187ml,7.49,No,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5340698_ea_000pns?name=pinot-grigio
-5340491-EA-000,The Ned,The Ned Rose/Blush,250ml,6.79,Yes,,"Beer, Wine & Cider",Rose Wine,https://www.paknsave.co.nz/shop/product/5340491_ea_000pns?name=rose/blush
 5340270-EA-000,Volfas Engelman,Volfas Engelman Porter 6%,568ml,5.29,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5340270_ea_000pns?name=porter-6%
 5340154-EA-000,Mullet,Mullet Hard Sparkly Prosecco,750ml,20.99,No,,"Beer, Wine & Cider",Champagne & Sparkling Wine,https://www.paknsave.co.nz/shop/product/5340154_ea_000pns?name=hard-sparkly-prosecco
 5340149-EA-000,The Ned,The Ned Sauvignon Blanc,250ml,6.79,Yes,,"Beer, Wine & Cider",White Wine,https://www.paknsave.co.nz/shop/product/5340149_ea_000pns?name=sauvignon-blanc
@@ -5573,7 +5574,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5336068-EA-000,Kirin,Kirin Ichiban Beer Lager,6 x 330ml,14.99,Yes,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5336068_ea_000pns?name=ichiban-beer-lager
 5336064-EA-000,Ou Lun Bao,Ou Lun Bao Mao Jian Cha Pi Beer,1l,12.49,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5336064_ea_000pns?name=mao-jian-cha-pi-beer
 5336062-EA-000,Maipile,Maipile German Style Craft Beer,1l,10.49,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5336062_ea_000pns?name=german-style-craft-beer
-5336050-EA-000,Haagen,Haagen Lager Beer,18 x 330ml,27.49,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5336050_ea_000pns?name=lager-beer
 5335966-EA-000,Urbanaut,Urbanaut Socal Low Carb Hazy Pale Ale,6 x 330ml,20.99,Yes,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5335966_ea_000pns?name=socal-low-carb-hazy-pale-ale
 5335931-EA-000,Parrotdog,Parrotdog Raptor APA Beer Cans,6 x 330ml,23.99,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5335931_ea_000pns?name=raptor-apa-beer-cans
 5335618-EA-000,Sunshine,Sunshine Sunrise 10 Hazy Pale Ale,440ml,8.99,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5335618_ea_000pns?name=sunrise-10-hazy-pale-ale
@@ -5700,7 +5700,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5300706-EA-000,Speight's,Speight's Summit Ultra Low Carb Lager With Lime Beer Bottles,12 x 330ml,26.99,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5300706_ea_000pns?name=summit-ultra-low-carb-lager-with-lime-beer-bottles
 5300312-EA-000,Graham Norton's Own,Graham Norton's Own He Devil Malbec,750ml,15.79,Yes,,"Beer, Wine & Cider",Red Wine,https://www.paknsave.co.nz/shop/product/5300312_ea_000pns?name=he-devil-malbec
 5299375-EA-000,Les Petites Jamelles,Les Petites Jamelles Jamelles Rose Pays d'Oc 2025,750ml,16.99,No,,"Beer, Wine & Cider",Rose Wine,https://www.paknsave.co.nz/shop/product/5299375_ea_000pns?name=jamelles-rose-pays-d'oc-2025
-5296905-EA-000,Lakeman Brewing Co,Lakeman Brewing Co Hairy Box Mixed Cans,6 x 330ml,24.99,No,,"Beer, Wine & Cider",Craft Beer,https://www.paknsave.co.nz/shop/product/5296905_ea_000pns?name=hairy-box-mixed-cans
 5296403-EA-000,Bavaria,Bavaria 8.6 Extreme Intense Strong Beer Can,500ml,5.99,No,,"Beer, Wine & Cider",Beer,https://www.paknsave.co.nz/shop/product/5296403_ea_000pns?name=8.6-extreme-intense-strong-beer-can
 5296322-EA-000,Brown Brothers,Brown Brothers Prosecco Rose,4 x 200ml,20.59,No,,"Beer, Wine & Cider",Mini Wine Bottles & Cans,https://www.paknsave.co.nz/shop/product/5296322_ea_000pns?name=prosecco-rose
 5295291-EA-000,Bach Brewing,Bach Brewing All Day Non-Alcoholic Original IPA Cans,6 x 330ml,17.99,Yes,,"Beer, Wine & Cider",Alcohol Free Drinks,https://www.paknsave.co.nz/shop/product/5295291_ea_000pns?name=all-day-non-alcoholic-original-ipa-cans
@@ -5732,7 +5731,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5253891-EA-000,Paseo,Paseo Ultra Soft Soothing Aloe Vera 3 Ply Tissues,140pk,3.29,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5253891_ea_000pns?name=ultra-soft-soothing-aloe-vera-3-ply-tissues
 5009254-EA-000,Colgate,Colgate Triple Action Original Mint Toothpaste,110g,3.19,No,,Health & Body,Dental & Oral Care,https://www.paknsave.co.nz/shop/product/5009254_ea_000pns?name=triple-action-original-mint-toothpaste
 5009616-EA-000,Protex,Protex Antibacterial Fresh Long Lasting Freshness Bar Soap,90g,2.19,No,,Health & Body,"Bath, Shower & Soap",https://www.paknsave.co.nz/shop/product/5009616_ea_000pns?name=antibacterial-fresh-long-lasting-freshness-bar-soap
-5253897-EA-000,Paseo,Paseo Ultra Soft Hypo Allergenic 3 Ply Gentle Pure White Tissues,140pk,3.29,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5253897_ea_000pns?name=ultra-soft-hypo-allergenic-3-ply-gentle-pure-white-tissues
+5253897-EA-000,Paseo,Paseo Ultra Soft Hypo Allergenic 3 Ply Gentle Pure White Tissues,140 sheets,3.29,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5253897_ea_000pns?name=ultra-soft-hypo-allergenic-3-ply-gentle-pure-white-tissues
 5269954-EA-000,Sorbent,Sorbent Luxury Sensitive 4 Ply Facial Tissues,80pk,3.49,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5269954_ea_000pns?name=luxury-sensitive-4-ply-facial-tissues
 5009617-EA-000,Protex,Protex Antibacterial Gentle For Sensitive Skin Bar Soap,90g,2.19,No,,Health & Body,"Bath, Shower & Soap",https://www.paknsave.co.nz/shop/product/5009617_ea_000pns?name=antibacterial-gentle-for-sensitive-skin-bar-soap
 5009682-EA-000,Macleans,Macleans Protect Mild Mint Toothpaste,90g,1.99,No,,Health & Body,Dental & Oral Care,https://www.paknsave.co.nz/shop/product/5009682_ea_000pns?name=protect-mild-mint-toothpaste
@@ -5749,7 +5748,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5013762-EA-000,Colgate,Colgate Medium Adult Toothbrush,1pk,1.59,Yes,,Health & Body,Dental & Oral Care,https://www.paknsave.co.nz/shop/product/5013762_ea_000pns?name=medium-adult-toothbrush
 5023741-EA-000,Pams,Pams Large & Thick 3 Ply Tissues,95pk,2.39,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5023741_ea_000pns?name=large-&-thick-3-ply-tissues
 5003725-EA-000,Pams,Pams Cotton Buds,100pk,1.19,No,,Health & Body,Tissues & Cotton Wool,https://www.paknsave.co.nz/shop/product/5003725_ea_000pns?name=cotton-buds
-5010792-EA-000,Halls,Halls Throaties Original Lozenges,34g,1.09,No,,Health & Body,Medical & First Aid,https://www.paknsave.co.nz/shop/product/5010792_ea_000pns?name=throaties-original-lozenges
 5010790-EA-000,Halls,Halls Throaties Honey & Lemon Lozenges,34g,1.09,No,,Health & Body,Medical & First Aid,https://www.paknsave.co.nz/shop/product/5010790_ea_000pns?name=throaties-honey-&-lemon-lozenges
 5006827-EA-000,Libra,Libra Maternity Pads,10pk,3.99,Yes,,Health & Body,Period & Continence Care,https://www.paknsave.co.nz/shop/product/5006827_ea_000pns?name=maternity-pads
 5027480-EA-000,Pams,Pams Total Clean Medium Tongue Cleaner Toothbrush,1pk,0.89,No,,Health & Body,Dental & Oral Care,https://www.paknsave.co.nz/shop/product/5027480_ea_000pns?name=total-clean-medium-tongue-cleaner-toothbrush
@@ -6534,11 +6532,11 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5031549-EA-000,Healtheries,Healtheries Women's Multi One A Day Tablets,30pk,12.69,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5031549_ea_000pns?name=women's-multi-one-a-day-tablets
 5031547-EA-000,Healtheries,Healtheries Women's Multi One A Day Tablets,60pk,18.69,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5031547_ea_000pns?name=women's-multi-one-a-day-tablets
 5094674-EA-000,Healtheries,"Healtheries Cranberry 50,000 Bladder & Urinary Tract Health Capsules",30pk,14.49,No,,Health & Body,Vitamins & Supplements,"https://www.paknsave.co.nz/shop/product/5094674_ea_000pns?name=cranberry-50,000-bladder-&-urinary-tract-health-capsules"
-5011529-EA-000,Garnier,Garnier Nutrisse 4.3 Cappuccino Dark Golden Brown Hair Colour,ea,11.19,No,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5011529_ea_000pns?name=nutrisse-4.3-cappuccino-dark-golden-brown-hair-colour
 5271147-EA-000,Dose & Co,Dose & Co Vanilla Collagen Creamer,340g,29.99,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5271147_ea_000pns?name=vanilla-collagen-creamer
 5248305-EA-000,Healtheries,Healtheries Vit C 1000mg Tropical Flavour Chewable Tablets,30pk,10.79,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5248305_ea_000pns?name=vit-c-1000mg-tropical-flavour-chewable-tablets
 5286531-EA-000,Schwarzkopf Extra Care,Schwarzkopf Extra Care Blonde Anti-Yellow Toning Purple Shampoo,250ml,11.99,Yes,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5286531_ea_000pns?name=blonde-anti-yellow-toning-purple-shampoo
 5247651-EA-000,Musashi,Musashi Shred & Burn Chocolate Flavour Powder,340g,33.99,No,,Health & Body,Sports Nutrition & Weight Management,https://www.paknsave.co.nz/shop/product/5247651_ea_000pns?name=shred-&-burn-chocolate-flavour-powder
+5283001-EA-000,Korbond,Korbond Redberry Sapphire File,1pk,5.0,No,,Health & Body,Make Up & Nail Care,https://www.paknsave.co.nz/shop/product/5283001_ea_000pns?name=redberry-sapphire-file
 5011540-EA-000,Garnier,Garnier Nutrisse 6 Acorn Light Brown Hair Colour,ea,11.19,No,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5011540_ea_000pns?name=nutrisse-6-acorn-light-brown-hair-colour
 5080524-EA-000,Red Seal,Red Seal Co-Q10 300mg Softgel Capsules,30pk,22.79,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5080524_ea_000pns?name=co-q10-300mg-softgel-capsules
 5025728-EA-000,Red Seal,Red Seal Women's Multi Vanilla Flavoured Tablets,60pk,18.99,No,,Health & Body,Vitamins & Supplements,https://www.paknsave.co.nz/shop/product/5025728_ea_000pns?name=women's-multi-vanilla-flavoured-tablets
@@ -6668,6 +6666,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5354139-EA-000,Moodi,Moodi Choc Hazelnut Plant Protein Ball,40g,2.99,Yes,,Health & Body,Sports Nutrition & Weight Management,https://www.paknsave.co.nz/shop/product/5354139_ea_000pns?name=choc-hazelnut-plant-protein-ball
 5352633-EA-000,Herbal Essences,Herbal Essences Moisture Chamomile Shampoo,600ml,14.99,No,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5352633_ea_000pns?name=moisture-chamomile-shampoo
 5352632-EA-000,Herbal Essences,Herbal Essences Petal Soft Rose Shampoo,600ml,14.99,No,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5352632_ea_000pns?name=petal-soft-rose-shampoo
+5352631-EA-000,Herbal Essences,Herbal Essences Petal Soft Rose Conditioner,600ml,14.99,No,,Health & Body,Hair Care,https://www.paknsave.co.nz/shop/product/5352631_ea_000pns?name=petal-soft-rose-conditioner
 5005844-EA-000,Silk,Silk Baby Fragrance Free Wipes,80pk,2.69,No,,Baby & Toddler,Baby Wipes,https://www.paknsave.co.nz/shop/product/5005844_ea_000pns?name=baby-fragrance-free-wipes
 5037478-EA-000,Kiddicare,Kiddicare Fragrance Free Ultra Thick Baby Wipes,72pk,1.99,No,,Baby & Toddler,Baby Wipes,https://www.paknsave.co.nz/shop/product/5037478_ea_000pns?name=fragrance-free-ultra-thick-baby-wipes
 5282188-EA-000,Ministars,Ministars Thick & Soft Fragrance Free Baby Wipes,80pk,1.79,Yes,,Baby & Toddler,Baby Wipes,https://www.paknsave.co.nz/shop/product/5282188_ea_000pns?name=thick-&-soft-fragrance-free-baby-wipes
@@ -6699,7 +6698,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5233684-EA-000,Rascals,Rascals Premium Nappy Pants Unisex Size 6 15-20kg Junior,26pk,16.99,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5233684_ea_000pns?name=premium-nappy-pants-unisex-size-6-15-20kg-junior
 5018115-EA-000,Natureland,Natureland Pumpkin Potato With Beef 6+ Months,120g,1.69,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5018115_ea_000pns?name=pumpkin-potato-with-beef-6+-months
 5022455-EA-000,Wattie's,Wattie's For Baby Banana & Apple Porridge 6+ Months Pureed,120g,1.59,Yes,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5022455_ea_000pns?name=for-baby-banana-&-apple-porridge-6+-months-pureed
-5012246-EA-000,Colgate,Colgate Kids Junior Bluey Extra Soft Toothbrush Ages 2-5 Years,1pk,3.49,Yes,,Baby & Toddler,Baby & Toddler Toiletries,https://www.paknsave.co.nz/shop/product/5012246_ea_000pns?name=kids-junior-bluey-extra-soft-toothbrush-ages-2-5-years
 5226045-EA-000,Little Bellies,Little Bellies Organic Banana Softcorn 10+ Months,8g,2.29,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5226045_ea_000pns?name=organic-banana-softcorn-10+-months
 5019372-EA-000,Pams,Pams Scented Nappy Bags,100pk,3.19,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5019372_ea_000pns?name=scented-nappy-bags
 5242378-EA-000,Silk,Silk Baby Water Wipes,100pk,5.39,No,,Baby & Toddler,Baby Wipes,https://www.paknsave.co.nz/shop/product/5242378_ea_000pns?name=baby-water-wipes
@@ -6709,6 +6707,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5267719-EA-000,Silk,Silk Flushable Wipes,96pk,6.89,Yes,,Baby & Toddler,Baby Wipes,https://www.paknsave.co.nz/shop/product/5267719_ea_000pns?name=flushable-wipes
 5037024-EA-000,Only Organic,Only Organic Coconut Strawberry & Goji Kindy 1+ Years,100g,1.99,Yes,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5037024_ea_000pns?name=coconut-strawberry-&-goji-kindy-1+-years
 5226046-EA-000,Little Bellies,Little Bellies Organic Berry & Apple Softcorn 10+ Months,8g,2.29,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5226046_ea_000pns?name=organic-berry-&-apple-softcorn-10+-months
+5226043-EA-000,Little Bellies,Little Bellies Organic Apple & Cinnamon Puffs 7+ Months,12g,2.29,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5226043_ea_000pns?name=organic-apple-&-cinnamon-puffs-7+-months
 5037025-EA-000,Only Organic,Only Organic Beef Bolognese Pasta 1-5 Years,220g,2.79,Yes,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5037025_ea_000pns?name=beef-bolognese-pasta-1-5-years
 5236273-EA-000,Karicare,Karicare 1 Gentle Nutrition Infant Formula From 0 To 6 Months,900g,20.39,No,,Baby & Toddler,Baby Formula,https://www.paknsave.co.nz/shop/product/5236273_ea_000pns?name=1-gentle-nutrition-infant-formula-from-0-to-6-months
 5233683-EA-000,Rascals,Rascals Premium Nappy Pants Unisex Size 5 13-18kg Walker,28pk,16.99,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5233683_ea_000pns?name=premium-nappy-pants-unisex-size-5-13-18kg-walker
@@ -6722,6 +6721,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5007885-EA-000,Aptamil,Aptamil Gold+ 3 Premium Toddler Milk Drink From 12+ Months,900g,27.89,No,,Baby & Toddler,Baby Formula,https://www.paknsave.co.nz/shop/product/5007885_ea_000pns?name=gold+-3-premium-toddler-milk-drink-from-12+-months
 5241243-EA-000,Wattie's,Wattie's For Baby Oatilicious Brekky Smoothies 8+Months Mashed,120g,1.59,Yes,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5241243_ea_000pns?name=for-baby-oatilicious-brekky-smoothies-8+months-mashed
 5233682-EA-000,Rascals,Rascals Premium Nappy Pants Unisex Size 4 10-15kg Toddler,32pk,16.99,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5233682_ea_000pns?name=premium-nappy-pants-unisex-size-4-10-15kg-toddler
+5227040-EA-000,Only Organic,Only Organic Pasta Bolognese 8+ Months,170g,2.79,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5227040_ea_000pns?name=pasta-bolognese-8+-months
 5005813-EA-000,Silk,Silk Baby Oil,200ml,3.09,No,,Baby & Toddler,Baby & Toddler Toiletries,https://www.paknsave.co.nz/shop/product/5005813_ea_000pns?name=baby-oil
 5227466-EA-000,Only Organic,Only Organic Mango Chicken & Coconut Rice 10+ Months,170g,2.79,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5227466_ea_000pns?name=mango-chicken-&-coconut-rice-10+-months
 5215859-EA-000,Pams,Pams Nappy Pants 10-15kg Toddler,13pk,4.99,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5215859_ea_000pns?name=nappy-pants-10-15kg-toddler
@@ -6768,7 +6768,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5013100-EA-000,Sudocrem,Sudocrem Barrier Cream,125g,15.69,No,,Baby & Toddler,Baby & Toddler Toiletries,https://www.paknsave.co.nz/shop/product/5013100_ea_000pns?name=barrier-cream
 5227037-EA-000,Only Organic,Only Organic Kumara Carrot & Coconut Rice 8+ Months,170g,2.79,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5227037_ea_000pns?name=kumara-carrot-&-coconut-rice-8+-months
 5283523-EA-000,Karicare,Karicare 2 Gold Premium Baby Formula From 6 To 12 Months,900g,27.99,No,,Baby & Toddler,Baby Formula,https://www.paknsave.co.nz/shop/product/5283523_ea_000pns?name=2-gold-premium-baby-formula-from-6-to-12-months
-5036917-EA-000,Rafferty's Garden,Rafferty's Garden Blueberry Banana & Apple Snack Bars 12+ Months,128g,6.09,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5036917_ea_000pns?name=blueberry-banana-&-apple-snack-bars-12+-months
 5271669-EA-000,Little Bellies,Little Bellies Organic Animal Biscuits 12+ Months,130g,5.09,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5271669_ea_000pns?name=organic-animal-biscuits-12+-months
 5266210-EA-000,Wattie's,Wattie's Organic Apple Pumpkin & Kumara With Blueberries 6+ Months Pureed,120g,2.29,No,,Baby & Toddler,Baby & Toddler Food,https://www.paknsave.co.nz/shop/product/5266210_ea_000pns?name=organic-apple-pumpkin-&-kumara-with-blueberries-6+-months-pureed
 5215863-EA-000,Pams,Pams Nappies 6-11kg Crawler,16pk,4.99,No,,Baby & Toddler,Nappies & Changing,https://www.paknsave.co.nz/shop/product/5215863_ea_000pns?name=nappies-6-11kg-crawler
@@ -7536,7 +7535,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5025140-EA-000,Energizer,Energizer 2032 Lithium Coin Battery,2pk,9.89,No,,Household & Cleaning,Batteries & Electrical,https://www.paknsave.co.nz/shop/product/5025140_ea_000pns?name=2032-lithium-coin-battery
 5260018-EA-000,Pams,Pams Compostable Sugarcane Dessert Bowls,20pk,5.29,No,,Household & Cleaning,Stationery & Entertainment,https://www.paknsave.co.nz/shop/product/5260018_ea_000pns?name=compostable-sugarcane-dessert-bowls
 5008183-EA-000,Chux,Chux Heavy Duty Scourer Pads,3pk,3.39,No,,Household & Cleaning,Kitchen Cleaners,https://www.paknsave.co.nz/shop/product/5008183_ea_000pns?name=heavy-duty-scourer-pads
-5200979-EA-000,Mortein,Mortein Indoor & Outdoor Citrus Multi Insect Automatic Spray,2pk,18.99,Yes,,Household & Cleaning,Pest & Insect Control,https://www.paknsave.co.nz/shop/product/5200979_ea_000pns?name=indoor-&-outdoor-citrus-multi-insect-automatic-spray
 5002853-EA-000,Steelo,Steelo Stainless Steel Wool Pads,5pk,5.99,No,,Household & Cleaning,Kitchen Cleaners,https://www.paknsave.co.nz/shop/product/5002853_ea_000pns?name=stainless-steel-wool-pads
 5013217-EA-000,Duck,Duck Marine Toilet Liquid Rim Block,50ml,4.99,No,,Household & Cleaning,Bathroom & Toilet Cleaners,https://www.paknsave.co.nz/shop/product/5013217_ea_000pns?name=marine-toilet-liquid-rim-block
 5270778-EA-000,Fab,Fab Fresh Blossoms Laundry Detergent Powder,7.5kg,26.99,No,,Household & Cleaning,Laundry,https://www.paknsave.co.nz/shop/product/5270778_ea_000pns?name=fresh-blossoms-laundry-detergent-powder
@@ -7605,7 +7603,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5025063-EA-000,Dettol Glen 20,Dettol Glen 20 Citrus Breeze Disinfectant Spray,300g,7.39,No,,Household & Cleaning,Cleaning & Accessories,https://www.paknsave.co.nz/shop/product/5025063_ea_000pns?name=citrus-breeze-disinfectant-spray
 5213494-EA-000,Bref,Bref Power Active Lemon Rim Block Toilet Cleaner,2 x 50g,6.39,No,,Household & Cleaning,Bathroom & Toilet Cleaners,https://www.paknsave.co.nz/shop/product/5213494_ea_000pns?name=power-active-lemon-rim-block-toilet-cleaner
 5021807-EA-000,Ecostore,Ecostore Dishwasher Tablets With Rinse Aid,50pk,15.99,Yes,,Household & Cleaning,Dishwashing,https://www.paknsave.co.nz/shop/product/5021807_ea_000pns?name=dishwasher-tablets-with-rinse-aid
-5015948-EA-000,Energizer,Energizer Max AAA Battery,8pk,8.49,Yes,,Household & Cleaning,Batteries & Electrical,https://www.paknsave.co.nz/shop/product/5015948_ea_000pns?name=max-aaa-battery
 5273844-EA-000,Cold Power,Cold Power Advanced Clean Laundry Detergent Liquid,4l,25.99,No,,Household & Cleaning,Laundry,https://www.paknsave.co.nz/shop/product/5273844_ea_000pns?name=advanced-clean-laundry-detergent-liquid
 5228787-EA-000,Air Wick,Air Wick Pure Cherry Blossom Freshmatic Refill,157g,10.19,No,,Household & Cleaning,Cleaning & Accessories,https://www.paknsave.co.nz/shop/product/5228787_ea_000pns?name=pure-cherry-blossom-freshmatic-refill
 5014645-EA-000,Selleys,Selleys Original Rapid Mould Killer,500ml,8.39,No,,Household & Cleaning,Cleaning & Accessories,https://www.paknsave.co.nz/shop/product/5014645_ea_000pns?name=original-rapid-mould-killer
@@ -8307,10 +8304,11 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5328978-EA-000,Pams,Pams Methylated Spirits,1l,7.19,No,,Household & Cleaning,Garage & Outdoor,https://www.paknsave.co.nz/shop/product/5328978_ea_000pns?name=methylated-spirits
 5328608-EA-000,Finish,Finish Quantum Lemon Dishwashing Tablets,18pk,13.69,No,,Household & Cleaning,Dishwashing,https://www.paknsave.co.nz/shop/product/5328608_ea_000pns?name=quantum-lemon-dishwashing-tablets
 5328604-EA-000,ArmourAll,ArmourAll Protectant,300ml,15.99,No,,Household & Cleaning,Garage & Outdoor,https://www.paknsave.co.nz/shop/product/5328604_ea_000pns?name=protectant
+5328569-EA-000,Ariel,Ariel Original All In 1 Laundry Pods,28pk,16.99,Yes,,Household & Cleaning,Laundry,https://www.paknsave.co.nz/shop/product/5328569_ea_000pns?name=original-all-in-1-laundry-pods
+5328567-EA-000,Ariel,Ariel Original 3 In 1 Laundry Pods,13pk,7.99,Yes,,Household & Cleaning,Laundry,https://www.paknsave.co.nz/shop/product/5328567_ea_000pns?name=original-3-in-1-laundry-pods
 5029371-EA-000,SeaStar,SeaStar Spring Rolls,750g,4.99,Yes,,"Snacks, Treats & Easy Meals",Easy Meals & Meal Kits,https://www.paknsave.co.nz/shop/product/5029371_ea_000pns?name=spring-rolls
 5026519-EA-000,Leaning Tower,Leaning Tower Pizza Pronto Meat Lovers,125g,1.79,No,,"Snacks, Treats & Easy Meals",Easy Meals & Meal Kits,https://www.paknsave.co.nz/shop/product/5026519_ea_000pns?name=pizza-pronto-meat-lovers
 5085794-EA-000,Pams,Pams Macaroni Cheese Toppa,145g,2.09,No,,"Snacks, Treats & Easy Meals",Easy Meals & Meal Kits,https://www.paknsave.co.nz/shop/product/5085794_ea_000pns?name=macaroni-cheese-toppa
-5231507-EA-000,Ceres Organics,Ceres Organics Original Organic Seaweed Snack Pack,8 x 2g,6.59,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5231507_ea_000pns?name=original-organic-seaweed-snack-pack
 5020304-EA-000,Tasti,Tasti Meganuts Peanut Butter Bars,6 x 40g,5.49,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5020304_ea_000pns?name=meganuts-peanut-butter-bars
 5088941-EA-000,Whittaker's,Whittaker's Fijian Ginger & KeriKeri Mandarin Chocolate Block,100g,5.49,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5088941_ea_000pns?name=fijian-ginger-&-kerikeri-mandarin-chocolate-block
 5014958-EA-000,Tasti,Tasti Fruitsies Apple Vanilla Snack Size Bars,10 x 20g,2.99,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5014958_ea_000pns?name=fruitsies-apple-vanilla-snack-size-bars
@@ -8503,7 +8501,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5037752-EA-000,Cadbury,Cadbury Marshmallow Chocolate Santa Sharepack,175g,5.29,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5037752_ea_000pns?name=marshmallow-chocolate-santa-sharepack
 5030253-EA-000,Wonderful Copenhagen,Wonderful Copenhagen Danish Butter Cookies,340g,7.99,Yes,,Pantry,Biscuits & Crackers,https://www.paknsave.co.nz/shop/product/5030253_ea_000pns?name=danish-butter-cookies
 5027525-EA-000,NERDS,NERDS Theatre Box Rainbow Candy,141g,4.49,No,,Pantry,World Foods,https://www.paknsave.co.nz/shop/product/5027525_ea_000pns?name=theatre-box-rainbow-candy
-5038807-EA-000,Ceres Organics,Ceres Organics Organic Seaweed Teriyaki Snack,5g,1.89,Yes,,Pantry,World Foods,https://www.paknsave.co.nz/shop/product/5038807_ea_000pns?name=organic-seaweed-teriyaki-snack
+5038807-EA-000,Ceres Organics,Ceres Organics Organic Seaweed Teriyaki Snack,5g,0.99,Yes,,Pantry,World Foods,https://www.paknsave.co.nz/shop/product/5038807_ea_000pns?name=organic-seaweed-teriyaki-snack
 5102867-EA-000,Eskal,Eskal Original Pretzels,75g,4.59,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5102867_ea_000pns?name=original-pretzels
 5275518-EA-000,Fresh To Go,Fresh To Go Ready To Eat Aioli Potato With Bacon,600g,10.89,No,,"Snacks, Treats & Easy Meals",Ready to Eat,https://www.paknsave.co.nz/shop/product/5275518_ea_000pns?name=ready-to-eat-aioli-potato-with-bacon
 5013298-EA-000,Eta,Eta Salted Peanuts,8 x 20g,4.59,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5013298_ea_000pns?name=salted-peanuts
@@ -8645,7 +8643,6 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5347284-EA-000,Tasti,Tasti Rise Cocoa Craze Low Carb Protein Bar,160g,6.99,No,,"Snacks, Treats & Easy Meals",Lunchbox Snacks,https://www.paknsave.co.nz/shop/product/5347284_ea_000pns?name=rise-cocoa-craze-low-carb-protein-bar
 5347283-EA-000,Tasti,Tasti Rise Berry Bombshell Low Carb Protein Bar,160g,6.99,No,,"Snacks, Treats & Easy Meals",Lunchbox Snacks,https://www.paknsave.co.nz/shop/product/5347283_ea_000pns?name=rise-berry-bombshell-low-carb-protein-bar
 5347246-EA-000,Amos,Amos Crystal Jewels Gummy,115g,3.99,No,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5347246_ea_000pns?name=crystal-jewels-gummy
-5347136-EA-000,Cadbury,Cadbury Christmas Bon Bon,78g,4.49,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5347136_ea_000pns?name=christmas-bon-bon
 5347029-EA-000,Skittles,Skittles Giants Filled Confectionery,125g,3.89,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5347029_ea_000pns?name=giants-filled-confectionery
 5346964-EA-000,M&M's,M&M's Peanut Pouch,380g,6.59,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5346964_ea_000pns?name=peanut-pouch
 5346963-EA-000,M&M's,M&M's Milk Chocolate Pouch,380g,6.59,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5346963_ea_000pns?name=milk-chocolate-pouch
@@ -8781,6 +8778,7 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5335875-EA-000,Doritos,Doritos Dinamita  Fiery Chili & Lime Tortilla Chips,110g,3.09,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5335875_ea_000pns?name=dinamita--fiery-chili-&-lime-tortilla-chips
 5335746-EA-000,Gusstop Kitchen,Gusstop Kitchen Shakshuka Original (Medium) Meal in a Jar,325g,7.69,No,,"Snacks, Treats & Easy Meals",Easy Meals & Meal Kits,https://www.paknsave.co.nz/shop/product/5335746_ea_000pns?name=shakshuka-original-(medium)-meal-in-a-jar
 5335466-EA-000,Elit,Elit The Taste Of Dubai Strawberry Cream And Kadaif Chocolate Bar,90g,3.99,No,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5335466_ea_000pns?name=the-taste-of-dubai-strawberry-cream-and-kadaif-chocolate-bar
+5335247-EA-000,Snactory,Snactory Roasted Salted Peanuts,125g,0.99,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5335247_ea_000pns?name=roasted-salted-peanuts
 5335024-EA-000,RJ's,RJ's Chocolate Licorice Twists,250g,3.79,Yes,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5335024_ea_000pns?name=chocolate-licorice-twists
 5334989-EA-000,On The Menu,On The Menu Entree Beef Lasagne,260g,4.39,No,,"Snacks, Treats & Easy Meals",Easy Meals & Meal Kits,https://www.paknsave.co.nz/shop/product/5334989_ea_000pns?name=entree-beef-lasagne
 5334872-EA-000,Pams,Pams Mix Merry Gummies,50g,2.79,No,,"Snacks, Treats & Easy Meals","Chocolate, Sweets & Chewing Gum",https://www.paknsave.co.nz/shop/product/5334872_ea_000pns?name=mix-merry-gummies
@@ -8809,3 +8807,4 @@ Product ID,Brand,Name,Size,Price,On Special,Promo Note,Department,Subcategory,Li
 5329362-EA-000,Snackachangi,Snackachangi Vinegar & Salt Giant Cashews,325g,12.99,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5329362_ea_000pns?name=vinegar-&-salt-giant-cashews
 5329316-EA-000,Snackachangi,Snackachangi Salted Cashews,325g,12.99,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5329316_ea_000pns?name=salted-cashews
 5329290-EA-000,GoodnessMe,GoodnessMe Really Fruity Family Mix Stickes & Nuggets Snack,270g,7.99,Yes,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5329290_ea_000pns?name=really-fruity-family-mix-stickes-&-nuggets-snack
+5328539-EA-000,Mother Earth,Mother Earth Nutty Sensations Chilli & Lime Cashews,360g,13.29,No,,"Snacks, Treats & Easy Meals","Chips, Nuts & Snacks",https://www.paknsave.co.nz/shop/product/5328539_ea_000pns?name=nutty-sensations-chilli-&-lime-cashews
